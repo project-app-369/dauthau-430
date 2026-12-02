@@ -4,6 +4,12 @@ Static GitHub Pages PWA. Rebuild index with `python build-site.py`. Editable con
 
 Production: https://project-app-369.github.io/dauthau-430/. ChatGPT Sites public access was withdrawn on 2026-11-25 and further updates there are disabled. Follow `AGENTS.md` for the GitHub-only deployment policy.
 
+## Knowledge-group study
+
+The Learn filter now covers 18 curated knowledge groups across all 430 original questions. Selecting a group opens a guide before practice: concise knowledge, memory rules, anchor facts, reasoning steps and common traps, with original-question citations for each teaching claim. The Lessons tab provides the same group map and complete question catalogs. Group practice supports 5/10/20 questions where available.
+
+Every catalog item and practice question shows its original number, source PDF page and a deep link back to the full bank (`?mode=learn&question=183`). Group reading does not mark questions learned. Original prompts, answers, question IDs and saved progress keys remain unchanged. Edit `knowledge-groups.json`; the build validates complete, non-overlapping membership and evidence links with `tools/validate_knowledge_groups.py`. See [KNOWLEDGE-GROUPS.md](KNOWLEDGE-GROUPS.md).
+
 The lecture PDF has 416 pages and is split into 50-page sections without resampling. Question links preserve original page labels while pointing to the correct local page in a section. Google login automatically syncs completed learning progress, bookmarks, flashcards and history through Firebase; guest progress can still be exported/imported. See [FIREBASE-SETUP.md](FIREBASE-SETUP.md) for the one-time Console configuration and owner-only rules.
 
 ## Fluent mobile-first interface

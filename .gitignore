@@ -2,3 +2,5 @@ node_modules/
 .sites-runtime/
 .sites-checkout/
 *.log
+__pycache__/
+*.py[cod]

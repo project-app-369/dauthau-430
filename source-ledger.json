@@ -8,5 +8,15 @@
     "pages": 416
   },
   "created": "2026-11-24",
-  "scope": "Study source answers; preserve historical notes; no claim of legal consolidation"
+  "scope": "Study source answers; preserve historical notes; no claim of legal consolidation",
+  "knowledgeGroups": {
+    "file": "knowledge-groups.json",
+    "authored": "2026-12-02",
+    "groups": 18,
+    "coverage": "Each original question 1–430 occurs in exactly one primary group",
+    "teachingClaims": 215,
+    "sourceLocators": "Original question ID and q.page in cau-hoi-goc.pdf; q.lecture retained for lecture parts",
+    "questionBankSha256": "7ba6dba7e056596f76d4aa99cfd2e5219f50fea10d746bd13d70421b8fd885c8",
+    "verification": "430/430 source prompts matched their referenced PDF pages; original prompts/options/answers unchanged"
+  }
 }

@@ -30,6 +30,9 @@ if dist!=r/'dist':
  for asset in list((r/'dist').glob('*.pdf'))+list((r/'dist').glob('bai-giang.html')):shutil.copy2(asset,dist/asset.name)
 data={'questions':json.loads((r/'questions.json').read_text(encoding='utf8')),'topics':json.loads((r/'topics.json').read_text(encoding='utf8'))}
 assert len(data['questions'])==430
+data['knowledgeGroups']=json.loads((r/'knowledge-groups.json').read_text(encoding='utf8'))
+from tools.validate_knowledge_groups import validate
+validate(data['knowledgeGroups'],data['questions'])
 html=(r/'template.html').read_text(encoding='utf8')
 def tag(name,value,prop=False):return '<meta '+('property' if prop else 'name')+'="'+name+'" content="'+h.escape(value,quote=True)+'">'
 image=public_url(social_assets[0][0])
@@ -48,7 +51,7 @@ if base:structured.update(url=base,image=image)
 metadata+=['<script type="application/ld+json">'+json.dumps(structured,ensure_ascii=False).replace('</','<\\/')+'</script>']
 html=html.replace('/*METADATA*/','\n'.join(metadata))
 html=html.replace('src="./icons/app-icon.svg"','src="./'+icon_assets['icons/app-icon.svg']+'"')
-for marker,name in [('STYLE','fluent.css'),('THEME','theme.js'),('APP','app.js'),('PWA','pwa.js'),('SYNC_MODEL','sync-model.js'),('SYNC_HTTP','sync-http.js'),('FIREBASE','firebase-client.js')]:
+for marker,name in [('STYLE','fluent.css'),('THEME','theme.js'),('KNOWLEDGE','knowledge.js'),('APP','app.js'),('PWA','pwa.js'),('SYNC_MODEL','sync-model.js'),('SYNC_HTTP','sync-http.js'),('FIREBASE','firebase-client.js')]:
  html=html.replace('/*'+marker+'*/',(r/name).read_text(encoding='utf8'))
 html=html.replace('/*APP_CHECK_CONFIG*/',json.dumps(json.loads((r/'firebase-appcheck.json').read_text(encoding='utf8')),ensure_ascii=False).replace('</','<\\/'))
 html=html.replace('/*CONTENT*/',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))
