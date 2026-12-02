@@ -8,6 +8,10 @@ Ngân hàng gốc `questions.json`, số câu, phương án, đáp án và trang
 
 Quy trình: chọn nhóm → đọc tóm tắt và mẹo nhớ → bắt đầu câu hỏi hoặc ôn nhóm → xem giải thích → mở câu/trang nguồn để kiểm chứng. Đọc hướng dẫn hoặc mở PDF không tự đánh dấu câu đã học. Các số liệu, mốc thời gian và ngoại lệ trong hướng dẫn bám theo câu nguồn được dẫn; không tự thay đáp án theo một phiên bản văn bản khác.
 
-Mỗi câu trong danh sách nhóm và màn luyện có nhãn số câu gốc, liên kết trang PDF nguồn, và đường mở câu đó trong ngân hàng đầy đủ. Dẫn chiếu bài giảng tiếp tục dùng đúng phần PDF/trang đã trích trong ngân hàng.
+Danh sách nhóm hiển thị liên tục đầy đủ câu hỏi và bốn phương án, dùng chung renderer đáp án và giải thích với bộ chính. Mỗi thẻ có thứ tự trong nhóm và liên kết “Câu gốc” để mở đúng câu trong bộ chính. Chọn đáp án ghi qua `recordAnswer` với ID gốc và lịch sử `learn`, nên tiến độ, câu sai, đánh dấu và đồng bộ dùng chung. Kết quả mới nhất từ bộ chính hoặc lượt ôn đã nộp cũng hiển thị khi quay lại nhóm. “Làm lại” chỉ mở một lần trả lời mới, không xóa lịch sử.
+
+Liên kết PDF, bài giảng và căn cứ hiện trong giải thích sau khi trả lời. Đọc hướng dẫn, cuộn danh sách và bấm “Làm lại” không tự ghi lượt học. Trạng thái làm lại chỉ giữ tạm trong giao diện và được xóa khi đổi tài khoản hoặc chuyển chế độ.
 
 Nội dung chỉnh sửa tại `knowledge-groups.json`. Build phải kiểm tra đủ 430 ID, không trùng nhóm, dẫn chứng hợp lệ và đủ năm phần hướng dẫn cho mọi nhóm. Chỉ publish GitHub Pages theo `AGENTS.md`.
+
+Kiểm tra luồng nhóm: build, phục vụ `dist` tại cổng 8843, chạy `node tools/group-practice.browser.cjs`. Cần Playwright và Edge; đặt `PLAYWRIGHT_PATH` nếu dùng thư viện runtime ngoài dự án. Có thể truyền URL GitHub Pages làm đối số để kiểm tra bản public. Bài kiểm tra chạy trong browser context riêng, chặn SDK Firebase và không ghi dữ liệu lên cloud.

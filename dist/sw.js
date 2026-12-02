@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='c5ef7a810f7a2f4b';
+const VERSION='df413fbaac4b0c61';
 const ROOT=new URL('./',self.registration.scope);
 const PREFIX='dauthau-430:'+ROOT.pathname+':';
 const CACHE=PREFIX+VERSION;
