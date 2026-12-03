@@ -1,0 +1,3362 @@
+[
+  {
+    "id": 1,
+    "category": "Viết tắt hồ sơ",
+    "term": "HSMT",
+    "full": "Hồ sơ mời thầu",
+    "meaning": "Bộ yêu cầu do phía tổ chức lựa chọn nhà thầu phát hành, quy định việc cần mua, cách dự thầu, tiêu chuẩn đánh giá và điều kiện hợp đồng.",
+    "memory": "Mời thầu là bên mua đưa đề bài.",
+    "questionIds": [
+      8,
+      10,
+      11,
+      14,
+      16,
+      20
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Viết tắt hồ sơ",
+    "term": "HSDT",
+    "full": "Hồ sơ dự thầu",
+    "meaning": "Bộ tài liệu nhà thầu nộp để đáp ứng HSMT, gồm đề xuất, tài liệu chứng minh và giá dự thầu theo yêu cầu.",
+    "memory": "Dự thầu là nhà thầu nộp bài.",
+    "questionIds": [
+      20,
+      46,
+      48,
+      49,
+      53,
+      58
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Viết tắt hồ sơ",
+    "term": "HSYC",
+    "full": "Hồ sơ yêu cầu",
+    "meaning": "Bộ yêu cầu sử dụng trong quy trình lựa chọn tương ứng, làm cơ sở để nhà thầu lập hồ sơ đề xuất.",
+    "memory": "Không dùng tên HSMT và HSYC thay nhau trong mọi quy trình.",
+    "questionIds": [
+      8,
+      21,
+      126,
+      131,
+      147,
+      151
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Viết tắt hồ sơ",
+    "term": "HSĐX / HSDX",
+    "full": "Hồ sơ đề xuất",
+    "meaning": "Hồ sơ nhà thầu lập để đáp ứng hồ sơ yêu cầu hoặc phần đề xuất được quy định trong quy trình.",
+    "memory": "Đọc xem đề đang nói đề xuất kỹ thuật, tài chính hay toàn bộ hồ sơ.",
+    "questionIds": [
+      17,
+      19,
+      26,
+      49,
+      126,
+      131
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Viết tắt hồ sơ",
+    "term": "HSMST",
+    "full": "Hồ sơ mời sơ tuyển",
+    "meaning": "Tài liệu nêu yêu cầu để sàng lọc nhà thầu trước bước mời thầu chính thức.",
+    "memory": "Sơ tuyển chưa phải quyết định trúng thầu.",
+    "questionIds": [
+      124,
+      147,
+      151,
+      159,
+      195,
+      263
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-",
+    "full": "Electronic — điện tử",
+    "meaning": "Tiền tố chỉ hồ sơ hoặc hoạt động được thực hiện bằng phương tiện điện tử trên Hệ thống.",
+    "memory": "E-HSMT có cùng vai trò mời thầu, nhưng được lập và phát hành điện tử.",
+    "questionIds": [
+      63,
+      77,
+      96,
+      263
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-HSMT",
+    "full": "Hồ sơ mời thầu qua mạng",
+    "meaning": "HSMT điện tử, gồm nội dung được số hóa trên Hệ thống và các tài liệu theo quy định của mẫu áp dụng.",
+    "memory": "Không mặc định mọi file đính kèm đều là phần yêu cầu có hiệu lực.",
+    "questionIds": [
+      28,
+      51,
+      52,
+      53,
+      60,
+      61
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-HSDT",
+    "full": "Hồ sơ dự thầu qua mạng",
+    "meaning": "HSDT do nhà thầu lập và nộp trên Hệ thống mạng đấu thầu quốc gia.",
+    "memory": "Sửa, rút, nộp lại phải đúng chức năng và thời điểm.",
+    "questionIds": [
+      72,
+      77,
+      81,
+      93,
+      96,
+      97
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-HSMST",
+    "full": "Hồ sơ mời sơ tuyển qua mạng",
+    "meaning": "Hồ sơ dùng để tổ chức sơ tuyển bằng phương thức điện tử.",
+    "memory": "Phân biệt với E-HSMT ở bước mời thầu chính thức.",
+    "questionIds": [
+      263
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-TBMT",
+    "full": "Thông báo mời thầu qua mạng",
+    "meaning": "Thông báo công khai về việc mời nhà thầu tham dự gói thầu trên Hệ thống.",
+    "memory": "Thông báo mời thầu không phải toàn bộ hồ sơ mời thầu.",
+    "questionIds": [
+      224,
+      252,
+      266,
+      269,
+      344,
+      407
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Viết tắt hồ sơ",
+    "term": "E-BDL",
+    "full": "Bảng dữ liệu đấu thầu điện tử",
+    "meaning": "Phần dữ liệu cụ thể hóa thông tin và yêu cầu của gói thầu trong hồ sơ điện tử.",
+    "memory": "Đọc cùng chỉ dẫn nhà thầu và tiêu chuẩn đánh giá.",
+    "questionIds": [
+      77
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Viết tắt hồ sơ",
+    "term": "KHLCNT",
+    "full": "Kế hoạch lựa chọn nhà thầu",
+    "meaning": "Kế hoạch tổ chức việc lựa chọn nhà thầu cho các gói, gồm những nội dung như giá, hình thức, phương thức, thời gian và loại hợp đồng.",
+    "memory": "Không đồng nhất với kế hoạch tổng thể lựa chọn nhà thầu.",
+    "questionIds": [
+      22,
+      33,
+      39,
+      40,
+      41,
+      42
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Viết tắt kỹ thuật",
+    "term": "EPC",
+    "full": "Engineering Procurement Construction",
+    "meaning": "Gói hoặc hợp đồng kết hợp thiết kế, mua sắm vật tư thiết bị và thi công xây dựng.",
+    "memory": "E = thiết kế; P = mua sắm; C = thi công.",
+    "questionIds": [
+      47,
+      54
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Viết tắt kỹ thuật",
+    "term": "EP",
+    "full": "Engineering Procurement",
+    "meaning": "Kết hợp thiết kế và mua sắm, cung cấp vật tư thiết bị.",
+    "memory": "Không bao gồm chữ C là thi công trong tên viết tắt.",
+    "questionIds": [
+      47
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Viết tắt kỹ thuật",
+    "term": "EC",
+    "full": "Engineering Construction",
+    "meaning": "Kết hợp thiết kế và thi công xây dựng.",
+    "memory": "Trong đề gói thầu EC, đây không phải tên cơ quan của EU.",
+    "questionIds": [
+      47,
+      54,
+      200
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Viết tắt kỹ thuật",
+    "term": "PC",
+    "full": "Procurement Construction",
+    "meaning": "Kết hợp mua sắm vật tư thiết bị và thi công xây dựng.",
+    "memory": "PC ở đây không có nghĩa là máy tính cá nhân.",
+    "questionIds": [
+      54
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Viết tắt kỹ thuật",
+    "term": "FEED",
+    "full": "Front End Engineering Design",
+    "meaning": "Thiết kế kỹ thuật tổng thể, là cơ sở triển khai thiết kế tiếp theo và các công việc mua sắm, xây dựng trong dự án tương ứng.",
+    "memory": "Không đồng nhất FEED với mọi loại thiết kế cơ sở hoặc thiết kế kỹ thuật.",
+    "questionIds": [
+      47
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Viết tắt kỹ thuật",
+    "term": "HS",
+    "full": "Harmonized System — hệ thống hài hòa mô tả và mã hóa hàng hóa",
+    "meaning": "Mã phân loại hàng hóa; trong câu về hợp đồng tương tự, mã HS là một dữ kiện để xét tính chất tương tự theo mẫu áp dụng.",
+    "memory": "Cùng mã HS chưa đủ để tự cộng mọi giá trị hợp đồng.",
+    "questionIds": [
+      70,
+      75,
+      90,
+      111
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Viết tắt quốc tế",
+    "term": "FTA",
+    "full": "Free Trade Agreement — Hiệp định thương mại tự do",
+    "meaning": "Thỏa thuận thương mại giữa các bên; một số hiệp định có cam kết mở cửa mua sắm chính phủ.",
+    "memory": "Có FTA không đồng nghĩa mọi gói thầu đều thuộc cam kết mua sắm.",
+    "questionIds": [
+      310,
+      312
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Viết tắt quốc tế",
+    "term": "CPTPP",
+    "full": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "meaning": "Hiệp định có các cam kết về nhiều lĩnh vực, trong đó có mua sắm chính phủ theo phạm vi cam kết.",
+    "memory": "Phải xét cơ quan mua sắm, đối tượng, ngưỡng và ngoại lệ.",
+    "questionIds": [
+      310,
+      311,
+      312,
+      315,
+      318,
+      319
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Viết tắt quốc tế",
+    "term": "EVFTA",
+    "full": "Hiệp định Thương mại tự do Việt Nam — Liên minh châu Âu",
+    "meaning": "Hiệp định thương mại giữa Việt Nam và EU, có cam kết mua sắm chính phủ.",
+    "memory": "Không lấy quy định chuyển tiếp của CPTPP áp sang EVFTA.",
+    "questionIds": [
+      310,
+      312,
+      315,
+      318,
+      319,
+      320
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Viết tắt quốc tế",
+    "term": "UKVFTA",
+    "full": "Hiệp định Thương mại tự do Việt Nam — Liên hiệp Vương quốc Anh và Bắc Ireland",
+    "meaning": "Hiệp định thương mại có phạm vi cam kết mua sắm chính phủ tương ứng.",
+    "memory": "Đọc đúng tên hiệp định và thời điểm trong câu hỏi.",
+    "questionIds": [
+      310,
+      312,
+      315,
+      319
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Viết tắt quốc tế",
+    "term": "RCEP",
+    "full": "Hiệp định Đối tác Kinh tế Toàn diện Khu vực",
+    "meaning": "Hiệp định thương mại khu vực xuất hiện trong các phương án của bộ câu hỏi.",
+    "memory": "Không suy rằng có RCEP là đã mở cửa đấu thầu như ba hiệp định được hỏi.",
+    "questionIds": [
+      312
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Viết tắt quốc tế",
+    "term": "GPA",
+    "full": "Government Procurement Agreement — Hiệp định về mua sắm chính phủ",
+    "meaning": "Hiệp định nhiều bên trong khuôn khổ WTO, chỉ ràng buộc các bên tham gia theo phạm vi cam kết.",
+    "memory": "Là thành viên WTO không tự động là thành viên GPA.",
+    "questionIds": [
+      321
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Viết tắt quốc tế",
+    "term": "WTO",
+    "full": "World Trade Organization — Tổ chức Thương mại Thế giới",
+    "meaning": "Tổ chức quốc tế về các quy tắc thương mại; GPA nằm trong khuôn khổ WTO.",
+    "memory": "Phân biệt tư cách thành viên WTO và tham gia GPA.",
+    "questionIds": [
+      321
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Viết tắt quốc tế",
+    "term": "EU",
+    "full": "European Union — Liên minh châu Âu",
+    "meaning": "Khối liên minh là một bên của EVFTA.",
+    "memory": "Không đồng nhất EU với mọi nước ở châu Âu.",
+    "questionIds": [
+      322,
+      378
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Viết tắt quốc tế",
+    "term": "ASEAN",
+    "full": "Association of Southeast Asian Nations — Hiệp hội các quốc gia Đông Nam Á",
+    "meaning": "Tổ chức khu vực xuất hiện trong các câu, phương án về hiệp định thương mại.",
+    "memory": "Thuộc ASEAN không tự động đồng nghĩa là nước thành viên của mọi hiệp định.",
+    "questionIds": [
+      322
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Viết tắt quốc tế",
+    "term": "ODA",
+    "full": "Official Development Assistance — hỗ trợ phát triển chính thức",
+    "meaning": "Nguồn hỗ trợ từ nhà tài trợ nước ngoài, có thể dưới các hình thức viện trợ hoặc khoản vay theo cơ chế tương ứng.",
+    "memory": "Đấu thầu quốc tế không chỉ dành cho gói ODA.",
+    "questionIds": [
+      314
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Viết tắt quốc tế",
+    "term": "PPP",
+    "full": "Public Private Partnership — đối tác công tư",
+    "meaning": "Phương thức hợp tác giữa Nhà nước và nhà đầu tư để thực hiện dự án theo pháp luật PPP.",
+    "memory": "Không gộp vào mọi trường hợp lựa chọn nhà đầu tư trong câu 411.",
+    "questionIds": [
+      411
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "UBND",
+    "full": "Ủy ban nhân dân",
+    "meaning": "Cơ quan hành chính nhà nước ở địa phương, được nhắc trong các tình huống về thẩm quyền.",
+    "memory": "Xác định đúng cấp và đúng vai trò trong câu hỏi.",
+    "questionIds": [
+      3,
+      24,
+      25,
+      143,
+      154,
+      175
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "HĐND",
+    "full": "Hội đồng nhân dân",
+    "meaning": "Cơ quan quyền lực nhà nước ở địa phương.",
+    "memory": "Không nhầm HĐND với UBND.",
+    "questionIds": [
+      413
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "BTC / TT-BTC",
+    "full": "Bộ Tài chính / Thông tư của Bộ trưởng Bộ Tài chính",
+    "meaning": "Ký hiệu cơ quan ban hành và loại văn bản, ví dụ 79/2025/TT-BTC.",
+    "memory": "Số và năm giúp xác định đúng phiên bản thông tư.",
+    "questionIds": [
+      51,
+      52,
+      53,
+      62,
+      63,
+      64
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "BKHĐT / TT-BKHĐT",
+    "full": "Bộ Kế hoạch và Đầu tư / Thông tư của Bộ trưởng Bộ Kế hoạch và Đầu tư",
+    "meaning": "Tên cơ quan và ký hiệu văn bản theo thời điểm ban hành, còn xuất hiện ở các tài liệu được dẫn.",
+    "memory": "Giữ nguyên tên trong ký hiệu văn bản lịch sử.",
+    "questionIds": [
+      317,
+      319,
+      324
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "BXD",
+    "full": "Bộ Xây dựng",
+    "meaning": "Ký hiệu cơ quan ban hành hoặc cơ quan chuyên ngành xây dựng trong tài liệu.",
+    "memory": "Không phải tên một hình thức lựa chọn nhà thầu.",
+    "questionIds": [
+      73
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "NĐ-CP",
+    "full": "Nghị định của Chính phủ",
+    "meaning": "Ký hiệu văn bản quy định chi tiết hoặc hướng dẫn thực hiện luật.",
+    "memory": "214/2025/NĐ-CP đọc là Nghị định số 214, năm 2025, của Chính phủ.",
+    "questionIds": [
+      16,
+      17,
+      19,
+      23,
+      26,
+      28
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "TT",
+    "full": "Thông tư",
+    "meaning": "Loại văn bản quy phạm pháp luật do chủ thể có thẩm quyền ban hành để quy định nội dung thuộc phạm vi được giao.",
+    "memory": "Đọc kèm số, năm và cơ quan ban hành.",
+    "questionIds": [
+      51,
+      52,
+      53,
+      62,
+      63,
+      64
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "QH15",
+    "full": "Quốc hội khóa XV",
+    "meaning": "Phần ký hiệu trong số hiệu luật, cho biết khóa Quốc hội ban hành.",
+    "memory": "22/2023/QH15 là số hiệu luật; 15 không phải số điều.",
+    "questionIds": [
+      38,
+      330,
+      412,
+      413,
+      426
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Viết tắt cơ quan văn bản",
+    "term": "VBHN",
+    "full": "Văn bản hợp nhất",
+    "meaning": "Văn bản trình bày nội dung một văn bản cùng các sửa đổi, bổ sung đã được hợp nhất.",
+    "memory": "Dùng để tra liền mạch; vẫn xác định văn bản sửa đổi và thời điểm áp dụng.",
+    "questionIds": []
+  },
+  {
+    "id": 39,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "VND",
+    "full": "Việt Nam đồng",
+    "meaning": "Mã tiền tệ quốc tế của đồng Việt Nam, dùng trong biểu giá và công thức.",
+    "memory": "Không nhầm mã tiền tệ với đơn vị tỷ hoặc triệu.",
+    "questionIds": [
+      73
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "PDF",
+    "full": "Portable Document Format",
+    "meaning": "Định dạng tài liệu dùng để giữ bố cục, phổ biến trong hồ sơ đính kèm và bài giảng.",
+    "memory": "File phải mở, đọc được và đáp ứng yêu cầu về tệp.",
+    "questionIds": [
+      228,
+      264
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "ZIP",
+    "full": "Định dạng nén tệp ZIP",
+    "meaning": "Định dạng gom và nén nhiều tệp vào một gói.",
+    "memory": "Nén file không làm mất nghĩa vụ bảo đảm tệp đọc được.",
+    "questionIds": [
+      228,
+      264
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "MS Office",
+    "full": "Microsoft Office",
+    "meaning": "Tên bộ phần mềm văn phòng được nêu làm ví dụ về phần mềm thông dụng.",
+    "memory": "Không phải thuật ngữ đánh giá năng lực nhà thầu.",
+    "questionIds": [
+      228,
+      264
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "N1 N2",
+    "full": "Các trọng số hoặc biến trong công thức chào giá của mẫu",
+    "meaning": "Ký hiệu cho từng hạng mục trong công thức quy đổi giá, theo đúng hướng dẫn của mẫu và chức năng Hệ thống.",
+    "memory": "Không có một nghĩa pháp lý cố định tách khỏi công thức.",
+    "questionIds": [
+      347
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "A B X Y A1 A2",
+    "full": "Ký hiệu giả định trong tình huống",
+    "meaning": "Các chữ đặt tên nhà thầu, công ty, gói thầu hoặc công trình trong đề.",
+    "memory": "Tên A hoặc B không phải dấu hiệu của đáp án đúng; Y có thể là biến nếu công thức định nghĩa như vậy.",
+    "questionIds": [
+      24,
+      28,
+      112
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Nền tảng và chủ thể",
+    "term": "Đấu thầu",
+    "full": "Quá trình lựa chọn theo quy định",
+    "meaning": "Quá trình lựa chọn nhà thầu hoặc nhà đầu tư để ký và thực hiện hợp đồng, theo các nguyên tắc cạnh tranh, công bằng, minh bạch, hiệu quả và trách nhiệm giải trình.",
+    "memory": "Không chỉ là chọn người có giá thấp nhất.",
+    "questionIds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Nền tảng và chủ thể",
+    "term": "Lựa chọn nhà thầu",
+    "full": "Chọn đơn vị thực hiện gói thầu",
+    "meaning": "Chọn bên cung cấp hàng hóa, tư vấn, phi tư vấn, xây lắp hoặc nội dung hỗn hợp theo yêu cầu.",
+    "memory": "Nhà thầu thực hiện gói; nhà đầu tư thực hiện dự án đầu tư kinh doanh.",
+    "questionIds": [
+      1,
+      2,
+      6,
+      8,
+      10,
+      11
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Nền tảng và chủ thể",
+    "term": "Lựa chọn nhà đầu tư",
+    "full": "Chọn chủ thể thực hiện dự án đầu tư kinh doanh",
+    "meaning": "Quá trình chọn nhà đầu tư cho dự án thuộc trường hợp phải tổ chức lựa chọn theo pháp luật liên quan.",
+    "memory": "Không bê nguyên tiêu chí giá thấp nhất của mua hàng sang.",
+    "questionIds": [
+      2,
+      6,
+      411,
+      412,
+      414,
+      415
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Nền tảng và chủ thể",
+    "term": "Gói thầu",
+    "full": "Phần công việc được tổ chức lựa chọn nhà thầu",
+    "meaning": "Một phần hoặc toàn bộ dự án, dự toán mua sắm hoặc phạm vi công việc được xác định để lựa chọn nhà thầu.",
+    "memory": "Một dự án có thể gồm nhiều gói thầu.",
+    "questionIds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      12
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Nền tảng và chủ thể",
+    "term": "Dự án",
+    "full": "Tập hợp mục tiêu và hoạt động đầu tư",
+    "meaning": "Phạm vi đầu tư được quản lý theo quyết định và pháp luật áp dụng, có thể được chia thành các gói để thực hiện.",
+    "memory": "Tổng mức đầu tư của dự án khác giá của một gói thầu.",
+    "questionIds": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      12
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Nền tảng và chủ thể",
+    "term": "Dự toán mua sắm",
+    "full": "Dự kiến kinh phí cho việc mua sắm",
+    "meaning": "Kinh phí được xác định, phê duyệt cho nhu cầu mua sắm theo cơ chế áp dụng.",
+    "memory": "Dự toán không hình thành dự án và gói thuộc dự án có thể có điều kiện khác nhau.",
+    "questionIds": [
+      32,
+      125,
+      242,
+      244,
+      261,
+      287
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Nền tảng và chủ thể",
+    "term": "Chủ đầu tư",
+    "full": "Chủ thể tổ chức quản lý việc mua sắm hoặc dự án theo nhiệm vụ được giao",
+    "meaning": "Có trách nhiệm tổ chức lựa chọn, phê duyệt hoặc thực hiện các công việc thuộc thẩm quyền theo quy định và phân công.",
+    "memory": "Không tự suy chủ đầu tư trực tiếp làm mọi công việc chuyên môn.",
+    "questionIds": [
+      3,
+      8,
+      15,
+      17,
+      20,
+      21
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Nền tảng và chủ thể",
+    "term": "Bên mời thầu",
+    "full": "Chủ thể thực hiện hoạt động mời thầu theo quy định",
+    "meaning": "Thực hiện các công việc của quá trình lựa chọn theo vai trò được pháp luật hoặc quyết định giao.",
+    "memory": "Phân biệt với người có thẩm quyền, chủ đầu tư và nhà thầu; vai trò phụ thuộc loại lựa chọn và phiên bản văn bản.",
+    "questionIds": [
+      138,
+      139,
+      146,
+      147,
+      209,
+      212
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Nền tảng và chủ thể",
+    "term": "Người có thẩm quyền",
+    "full": "Người quyết định các nội dung thuộc thẩm quyền luật định",
+    "meaning": "Chủ thể có quyền quyết định, phê duyệt hoặc xử lý nội dung cụ thể theo quy định.",
+    "memory": "Đọc đúng động từ và đối tượng: lập, thẩm định, phê duyệt hay giải quyết kiến nghị.",
+    "questionIds": [
+      86,
+      87,
+      93,
+      102,
+      130,
+      136
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Nền tảng và chủ thể",
+    "term": "Tổ chuyên gia",
+    "full": "Nhóm thực hiện công việc chuyên môn đấu thầu",
+    "meaning": "Những người có năng lực phù hợp để lập hoặc đánh giá hồ sơ và làm công việc chuyên môn theo nhiệm vụ.",
+    "memory": "Không đồng nhất tổ chuyên gia với tổ thẩm định.",
+    "questionIds": [
+      23,
+      56,
+      94,
+      113,
+      128,
+      129
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Nền tảng và chủ thể",
+    "term": "Tổ thẩm định",
+    "full": "Nhóm kiểm tra xem xét trước khi phê duyệt",
+    "meaning": "Thực hiện việc thẩm định nội dung, hồ sơ hoặc kết quả theo nhiệm vụ và quy định.",
+    "memory": "Lập hồ sơ và thẩm định chính hồ sơ đó có yêu cầu độc lập.",
+    "questionIds": [
+      128,
+      129,
+      150,
+      285,
+      384,
+      385
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Nền tảng và chủ thể",
+    "term": "Nhà thầu chính",
+    "full": "Nhà thầu đứng tên tham dự và ký hợp đồng nếu được chọn",
+    "meaning": "Có thể tham dự độc lập hoặc dưới hình thức liên danh, chịu trách nhiệm theo hồ sơ và hợp đồng.",
+    "memory": "Có thuê thầu phụ vẫn phải chịu trách nhiệm đối với công việc nhận thực hiện.",
+    "questionIds": [
+      95,
+      360,
+      400
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Nền tảng và chủ thể",
+    "term": "Nhà thầu phụ",
+    "full": "Bên thực hiện một phần công việc do nhà thầu chính giao",
+    "meaning": "Tham gia qua hợp đồng với nhà thầu chính theo phạm vi được phép hoặc chấp thuận.",
+    "memory": "Không tự cộng toàn bộ năng lực thầu phụ vào năng lực nhà thầu chính.",
+    "questionIds": [
+      28,
+      29,
+      77,
+      95,
+      112,
+      118
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Nền tảng và chủ thể",
+    "term": "Nhà thầu phụ đặc biệt",
+    "full": "Thầu phụ đảm nhận phần công việc đặc thù theo yêu cầu",
+    "meaning": "Nhà thầu phụ có năng lực, kinh nghiệm riêng cho phần công việc quan trọng được quy định trong hồ sơ.",
+    "memory": "Việc xem xét năng lực áp dụng theo đúng trường hợp của mẫu.",
+    "questionIds": [
+      29,
+      77
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Nền tảng và chủ thể",
+    "term": "Liên danh",
+    "full": "Nhiều thành viên cùng đứng tên dự thầu",
+    "meaning": "Các thành viên thỏa thuận cùng tham dự, phân công phần việc và trách nhiệm khi thực hiện gói.",
+    "memory": "Liên danh không phải quan hệ thuê thầu phụ.",
+    "questionIds": [
+      7,
+      11,
+      100,
+      112,
+      113,
+      158
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Nền tảng và chủ thể",
+    "term": "Thỏa thuận liên danh",
+    "full": "Văn bản phân công trong liên danh",
+    "meaning": "Quy định thành viên đứng đầu, phần việc, tỷ lệ và trách nhiệm của các thành viên theo yêu cầu.",
+    "memory": "Mẫu số tính tỷ lệ phải rõ: toàn liên danh hay riêng một thành viên.",
+    "questionIds": [
+      100,
+      112,
+      229,
+      249
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Nền tảng và chủ thể",
+    "term": "Nhà thầu trong nước và nước ngoài",
+    "full": "Phân loại nhà thầu theo pháp luật áp dụng",
+    "meaning": "Phân loại dựa vào việc thành lập, quốc tịch và các tiêu chí pháp lý tương ứng.",
+    "memory": "Không chỉ nhìn nguồn gốc hàng hóa để xác định quốc tịch nhà thầu.",
+    "questionIds": [
+      7
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Nền tảng và chủ thể",
+    "term": "Ngân sách nhà nước",
+    "full": "Nguồn tiền ngân sách theo pháp luật ngân sách",
+    "meaning": "Nguồn vốn là dữ kiện quan trọng khi xác định phạm vi áp dụng trong bộ câu hỏi.",
+    "memory": "Vốn tự có chiếm phần lớn không tự động làm mất yếu tố ngân sách của dự án.",
+    "questionIds": [
+      1,
+      3,
+      12,
+      21,
+      38,
+      99
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Nền tảng và chủ thể",
+    "term": "Vốn chủ sở hữu",
+    "full": "Nguồn vốn thuộc chủ sở hữu của doanh nghiệp hoặc nhà đầu tư",
+    "meaning": "Một chỉ tiêu tài chính để xem khả năng tham gia và thực hiện dự án theo yêu cầu.",
+    "memory": "Khác vốn vay và không đồng nghĩa với doanh thu.",
+    "questionIds": [
+      424
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Nền tảng và chủ thể",
+    "term": "Doanh nghiệp nhà nước",
+    "full": "Doanh nghiệp được xác định theo tiêu chí của pháp luật doanh nghiệp",
+    "meaning": "Loại chủ thể xuất hiện trong câu về nguồn vốn và phạm vi áp dụng.",
+    "memory": "Không chỉ nhìn tên doanh nghiệp; đọc nguồn vốn và cơ chế được mô tả.",
+    "questionIds": [
+      1,
+      12,
+      172,
+      368,
+      369
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Nền tảng và chủ thể",
+    "term": "Đơn vị sự nghiệp công lập tự bảo đảm",
+    "full": "Đơn vị có cơ chế tự chủ tài chính tương ứng",
+    "meaning": "Đơn vị tự bảo đảm chi thường xuyên hoặc cả chi đầu tư theo phân loại được nêu trong đề.",
+    "memory": "Hai mức tự bảo đảm có phạm vi khác nhau; không bỏ qua điều kiện sử dụng ngân sách.",
+    "questionIds": [
+      1,
+      12
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Dịch vụ tư vấn",
+    "full": "Công việc cung cấp giải pháp chuyên môn trí tuệ",
+    "meaning": "Ví dụ lập quy hoạch, thiết kế, kiểm toán, tư vấn quản lý hoặc công việc tương ứng.",
+    "memory": "Học theo bản chất sản phẩm đầu ra.",
+    "questionIds": [
+      4,
+      6,
+      26,
+      31,
+      34,
+      35
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Dịch vụ phi tư vấn",
+    "full": "Dịch vụ thực hiện công việc vận hành hoặc tác nghiệp",
+    "meaning": "Ví dụ in ấn, giặt là, vệ sinh hoặc thuê hệ thống theo tình huống được phân loại.",
+    "memory": "Có liên quan máy móc chưa chắc là gói mua sắm hàng hóa.",
+    "questionIds": [
+      5,
+      6,
+      31,
+      36,
+      71,
+      91
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Hàng hóa",
+    "full": "Sản phẩm được cung cấp theo gói thầu",
+    "meaning": "Có thể gồm máy móc, thiết bị, vật tư, thuốc và phần mềm thương mại trong phạm vi quy định.",
+    "memory": "Phần mềm thương mại khác công việc tư vấn phát triển giải pháp riêng.",
+    "questionIds": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Xây lắp",
+    "full": "Thi công xây dựng và lắp đặt công trình",
+    "meaning": "Công việc tạo lập, cải tạo hoặc lắp đặt thuộc phạm vi xây dựng của gói.",
+    "memory": "Đọc thêm loại, cấp và kết cấu công trình khi xét kinh nghiệm tương tự.",
+    "questionIds": [
+      5,
+      6,
+      19,
+      28,
+      31,
+      35
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Gói thầu hỗn hợp",
+    "full": "Gói kết hợp nhiều loại công việc",
+    "meaning": "Ví dụ EP, EC, PC, EPC hoặc phạm vi kết hợp được pháp luật quy định.",
+    "memory": "Không áp máy móc toàn bộ quy tắc của một gói hàng hóa thuần túy.",
+    "questionIds": [
+      132,
+      201,
+      251,
+      328
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Phần mềm thương mại",
+    "full": "Phần mềm có sẵn được cung cấp theo cơ chế thương mại",
+    "meaning": "Trong bộ câu hỏi, việc mua phần mềm thương mại được xem theo nhóm hàng hóa.",
+    "memory": "Phân biệt mua bản quyền có sẵn với thuê tư vấn thiết kế hệ thống riêng.",
+    "questionIds": [
+      4,
+      5,
+      9
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Loại cấp kết cấu công trình",
+    "full": "Các thuộc tính phân loại của công trình",
+    "meaning": "Dùng để xác định tính chất, mức độ yêu cầu và khả năng công nhận công trình tương tự.",
+    "memory": "Đủ tổng giá trị chưa chắc đáp ứng cấp hoặc loại kết cấu.",
+    "questionIds": [
+      104,
+      109,
+      360
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Nhân sự chủ chốt",
+    "full": "Những vị trí quan trọng để thực hiện gói thầu",
+    "meaning": "Nhân sự được yêu cầu, đánh giá và huy động theo tính chất gói và mẫu áp dụng.",
+    "memory": "Không mặc định gói hàng hóa nào cũng được yêu cầu giống gói xây lắp.",
+    "questionIds": [
+      48,
+      81,
+      105,
+      317,
+      355,
+      359
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Thiết bị thi công chủ yếu",
+    "full": "Máy móc quan trọng phục vụ thực hiện công việc",
+    "meaning": "Các thiết bị cần huy động để đáp ứng yêu cầu thi công hoặc cung cấp dịch vụ.",
+    "memory": "Đọc đúng điều kiện chứng minh quyền sở hữu, thuê hoặc khả năng huy động.",
+    "questionIds": [
+      85
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Mã hiệu nhãn hiệu xuất xứ hãng sản xuất",
+    "full": "Các thông tin nhận diện hàng hóa",
+    "meaning": "Cho biết sản phẩm được chào là gì, thương hiệu nào, nguồn gốc nào và do ai sản xuất.",
+    "memory": "Không thể luôn dùng catalog để thay việc kê khai các thông tin bắt buộc.",
+    "questionIds": [
+      94,
+      205,
+      349
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Catalog / catalogue",
+    "full": "Tài liệu giới thiệu thông số sản phẩm",
+    "meaning": "Tài liệu thương mại hoặc kỹ thuật giúp đối chiếu đặc tính hàng hóa.",
+    "memory": "Đính catalog không tự sửa được việc không xác định rõ hàng đã chào.",
+    "questionIds": [
+      350
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Hàng mẫu",
+    "full": "Mẫu sản phẩm cung cấp để kiểm tra đánh giá",
+    "meaning": "Dùng trong trường hợp được yêu cầu để đối chiếu tính năng, chất lượng hoặc thuộc tính theo hồ sơ.",
+    "memory": "Không mặc định mọi gói hàng hóa đều phải nộp mẫu.",
+    "questionIds": [
+      65,
+      290,
+      342
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Giấy phép bán hàng",
+    "full": "Tài liệu xác nhận quyền hoặc sự cho phép cung cấp sản phẩm",
+    "meaning": "Có thể do nhà sản xuất hoặc chủ thể liên quan phát hành, tùy trường hợp và yêu cầu hợp lệ.",
+    "memory": "Không biến giấy phép thành điều kiện hạn chế cạnh tranh cho mọi hàng hóa.",
+    "questionIds": [
+      51,
+      59
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Tương đương",
+    "full": "Đáp ứng mức yêu cầu tương ứng theo tiêu chí",
+    "meaning": "Giải pháp hoặc hàng hóa khác đáp ứng yêu cầu về đặc tính, công năng và chất lượng theo chuẩn đánh giá.",
+    "memory": "Không chỉ tự tuyên bố là tương đương; phải chứng minh theo hồ sơ.",
+    "questionIds": [
+      61,
+      192,
+      324,
+      379
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Hình thức và quy trình",
+    "term": "Đấu thầu rộng rãi",
+    "full": "Hình thức không hạn chế số lượng nhà thầu hoặc nhà đầu tư tham dự",
+    "meaning": "Những chủ thể đáp ứng điều kiện có thể tham gia theo thông báo và hồ sơ.",
+    "memory": "Không phải giới hạn sẵn một danh sách ngắn trong mọi trường hợp.",
+    "questionIds": [
+      17,
+      33,
+      34,
+      35,
+      37,
+      45
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Hình thức và quy trình",
+    "term": "Đấu thầu hạn chế",
+    "full": "Hình thức mời những nhà thầu hoặc nhà đầu tư đáp ứng yêu cầu đặc thù",
+    "meaning": "Áp dụng theo điều kiện quy định, với phạm vi được mời tương ứng.",
+    "memory": "Hạn chế không có nghĩa được tùy ý chọn người thân quen.",
+    "questionIds": [
+      33,
+      37,
+      132,
+      134,
+      238,
+      255
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Hình thức và quy trình",
+    "term": "Chỉ định thầu",
+    "full": "Hình thức lựa chọn theo các trường hợp được phép",
+    "meaning": "Lựa chọn nhà thầu theo cơ chế chỉ định khi đáp ứng căn cứ và điều kiện áp dụng.",
+    "memory": "Được áp dụng không đồng nghĩa bắt buộc chỉ định hoặc được bỏ mọi thủ tục.",
+    "questionIds": [
+      22,
+      32,
+      34,
+      119,
+      131,
+      189
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Hình thức và quy trình",
+    "term": "Chỉ định thầu rút gọn",
+    "full": "Quy trình chỉ định được giản lược cho trường hợp đủ điều kiện",
+    "meaning": "Một quy trình cụ thể trong chỉ định thầu, có bước làm và trách nhiệm theo quy định.",
+    "memory": "Không phải chào giá trực tuyến rút gọn.",
+    "questionIds": [
+      131,
+      405
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Hình thức và quy trình",
+    "term": "Chào hàng cạnh tranh",
+    "full": "Hình thức lựa chọn với gói đáp ứng điều kiện áp dụng",
+    "meaning": "Tổ chức cạnh tranh thông qua hồ sơ và quy trình của hình thức chào hàng cạnh tranh.",
+    "memory": "Khác cơ chế chào giá nhiều lượt trực tuyến.",
+    "questionIds": [
+      31,
+      34,
+      74,
+      82,
+      103,
+      127
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Hình thức và quy trình",
+    "term": "Mua sắm trực tiếp",
+    "full": "Mua sắm dựa trên kết quả hợp đồng trước theo điều kiện luật định",
+    "meaning": "Cơ chế lựa chọn cho nhu cầu tương tự, phải xét điều kiện hợp đồng trước, thời gian, đơn giá và phạm vi.",
+    "memory": "Trực tiếp không có nghĩa là ra cửa hàng mua ngay, cũng không phải mua sắm trực tuyến.",
+    "questionIds": [
+      33,
+      36,
+      37,
+      126,
+      251,
+      273
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Hình thức và quy trình",
+    "term": "Tự thực hiện",
+    "full": "Chủ thể có đủ điều kiện tự làm công việc",
+    "meaning": "Thực hiện gói theo cơ chế được phép khi đáp ứng năng lực, kinh nghiệm và điều kiện tương ứng.",
+    "memory": "Không phải tự ý bỏ tổ chức lựa chọn trong mọi trường hợp.",
+    "questionIds": [
+      2,
+      119,
+      180,
+      201,
+      213,
+      216
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Hình thức và quy trình",
+    "term": "Lựa chọn trong trường hợp đặc biệt",
+    "full": "Cơ chế cho tình huống đặc thù đáp ứng căn cứ quy định",
+    "meaning": "Áp dụng theo điều kiện, thẩm quyền và phương án được yêu cầu cho trường hợp đó.",
+    "memory": "Không coi mọi tình huống khó xử lý là trường hợp đặc biệt.",
+    "questionIds": [
+      392
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Hình thức và quy trình",
+    "term": "Đặt hàng / giao nhiệm vụ",
+    "full": "Cơ chế tổ chức cung cấp sản phẩm dịch vụ công theo quy định",
+    "meaning": "Giao thực hiện công việc theo điều kiện và khung pháp luật áp dụng, có trách nhiệm về kết quả và kinh phí.",
+    "memory": "Không đồng nhất với đặt đơn mua sắm trực tuyến trên Hệ thống.",
+    "questionIds": [
+      38,
+      144,
+      251,
+      298,
+      299,
+      331
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Hình thức và quy trình",
+    "term": "Hình thức lựa chọn",
+    "full": "Cách thức tổ chức lựa chọn theo nhóm luật định",
+    "meaning": "Ví dụ đấu thầu rộng rãi, hạn chế, chỉ định thầu, chào hàng cạnh tranh.",
+    "memory": "Hình thức khác phương thức và phương pháp đánh giá.",
+    "questionIds": [
+      33,
+      34,
+      38,
+      42,
+      134,
+      166
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Hình thức và quy trình",
+    "term": "Phương thức lựa chọn",
+    "full": "Cách bố trí giai đoạn và túi hồ sơ",
+    "meaning": "Quy định việc lập, nộp và đánh giá hồ sơ theo một hoặc hai giai đoạn, một hoặc hai túi.",
+    "memory": "Không phải tên hình thức như chỉ định hay rộng rãi.",
+    "questionIds": [
+      260,
+      375
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Hình thức và quy trình",
+    "term": "Một giai đoạn một túi hồ sơ",
+    "full": "Nộp kỹ thuật và tài chính trong một bộ theo một giai đoạn",
+    "meaning": "Nhà thầu nộp hồ sơ theo cấu trúc của phương thức này và được đánh giá theo trình tự tương ứng.",
+    "memory": "Một túi không có nghĩa chỉ xem mỗi giá.",
+    "questionIds": [
+      70,
+      132,
+      232,
+      260,
+      333,
+      345
+    ]
+  },
+  {
+    "id": 92,
+    "category": "Hình thức và quy trình",
+    "term": "Một giai đoạn hai túi hồ sơ",
+    "full": "Nộp phần kỹ thuật và tài chính riêng trong cùng một giai đoạn",
+    "meaning": "Đánh giá kỹ thuật trước, phần tài chính được xử lý theo điều kiện mở và đánh giá tương ứng.",
+    "memory": "Nộp cùng đợt nhưng không mở hai phần tùy ý cùng lúc.",
+    "questionIds": [
+      83,
+      103,
+      183,
+      420
+    ]
+  },
+  {
+    "id": 93,
+    "category": "Hình thức và quy trình",
+    "term": "Hai giai đoạn",
+    "full": "Tổ chức lựa chọn qua hai bước nộp và hoàn thiện hồ sơ theo phương thức",
+    "meaning": "Dùng cho trường hợp phù hợp để làm rõ, hoàn chỉnh yêu cầu trước bước hồ sơ tiếp theo.",
+    "memory": "Hai giai đoạn không phải chỉ là hai túi hồ sơ.",
+    "questionIds": [
+      168,
+      251,
+      420
+    ]
+  },
+  {
+    "id": 94,
+    "category": "Hình thức và quy trình",
+    "term": "Sơ tuyển",
+    "full": "Sàng lọc năng lực trước mời thầu chính thức",
+    "meaning": "Đánh giá theo hồ sơ sơ tuyển để xác định các nhà thầu đáp ứng và được tham gia bước tiếp.",
+    "memory": "Qua sơ tuyển chưa đồng nghĩa trúng thầu.",
+    "questionIds": [
+      87,
+      124,
+      147,
+      151,
+      159,
+      195
+    ]
+  },
+  {
+    "id": 95,
+    "category": "Hình thức và quy trình",
+    "term": "Mời quan tâm",
+    "full": "Bước tiếp nhận và xem xét sự quan tâm theo quy trình",
+    "meaning": "Dùng để nhận diện các chủ thể quan tâm, đáp ứng yêu cầu bước này trước lựa chọn tiếp.",
+    "memory": "Yêu cầu của nhà thầu tư vấn và nhà đầu tư có thể khác nhau.",
+    "questionIds": [
+      124,
+      147,
+      151,
+      159,
+      195,
+      389
+    ]
+  },
+  {
+    "id": 96,
+    "category": "Hình thức và quy trình",
+    "term": "Danh sách ngắn",
+    "full": "Danh sách các chủ thể được lựa chọn cho bước tiếp theo",
+    "meaning": "Được xác định qua sơ tuyển, mời quan tâm hoặc cơ chế lập danh sách tương ứng.",
+    "memory": "Không phải danh sách nhà thầu trúng thầu.",
+    "questionIds": [
+      53,
+      332
+    ]
+  },
+  {
+    "id": 97,
+    "category": "Hình thức và quy trình",
+    "term": "Kế hoạch tổng thể lựa chọn nhà thầu",
+    "full": "Định hướng tổng thể việc tổ chức lựa chọn của dự án",
+    "meaning": "Nhìn bao quát chiến lược, tổ chức, tiến độ và cách triển khai việc lựa chọn trong phạm vi áp dụng.",
+    "memory": "Khác kế hoạch lựa chọn nhà thầu của các gói cụ thể.",
+    "questionIds": [
+      45,
+      146
+    ]
+  },
+  {
+    "id": 98,
+    "category": "Hình thức và quy trình",
+    "term": "Thời điểm đóng thầu",
+    "full": "Hạn chót tiếp nhận hồ sơ",
+    "meaning": "Mốc kết thúc việc nộp hồ sơ theo thông báo, hồ sơ hoặc điều chỉnh hợp lệ.",
+    "memory": "Trước và sau đóng thầu có quyền sửa, rút, làm rõ khác nhau.",
+    "questionIds": [
+      64,
+      65,
+      87,
+      96,
+      98,
+      102
+    ]
+  },
+  {
+    "id": 99,
+    "category": "Hình thức và quy trình",
+    "term": "Mở thầu / biên bản mở thầu",
+    "full": "Mở và ghi nhận thông tin hồ sơ theo quy trình",
+    "meaning": "Công khai hoặc ghi nhận các nội dung bắt buộc theo loại lựa chọn và phương thức.",
+    "memory": "Mở thầu chưa phải đánh giá đạt hay quyết định trúng.",
+    "questionIds": [
+      65,
+      87,
+      102,
+      121,
+      191,
+      196
+    ]
+  },
+  {
+    "id": 100,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Chỉ dẫn nhà thầu",
+    "full": "Hướng dẫn cách tham dự và lập hồ sơ",
+    "meaning": "Phần quy định cách chuẩn bị, nộp, làm rõ, đánh giá và các yêu cầu chung.",
+    "memory": "Đọc cùng bảng dữ liệu cụ thể của gói.",
+    "questionIds": [
+      58
+    ]
+  },
+  {
+    "id": 101,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Bảng dữ liệu đấu thầu",
+    "full": "Thông tin cụ thể của gói thầu",
+    "meaning": "Cụ thể hóa các nội dung như thời gian, yêu cầu và dữ liệu cần dùng khi tham dự.",
+    "memory": "Không nhầm bảng dữ liệu với toàn bộ HSMT.",
+    "questionIds": [
+      58
+    ]
+  },
+  {
+    "id": 102,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Tiêu chuẩn đánh giá",
+    "full": "Thước đo được sử dụng để xét hồ sơ",
+    "meaning": "Các yêu cầu và cách đánh giá tính hợp lệ, năng lực, kỹ thuật hoặc tài chính.",
+    "memory": "Không được tự thêm tiêu chí sau khi đã nhận hồ sơ.",
+    "questionIds": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ]
+  },
+  {
+    "id": 103,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Tư cách hợp lệ",
+    "full": "Điều kiện pháp lý để được tham dự hợp lệ",
+    "meaning": "Kiểm tra các điều kiện về chủ thể, trạng thái pháp lý và các yêu cầu liên quan theo loại nhà thầu.",
+    "memory": "Khác với có đủ hợp đồng tương tự hoặc đủ điểm kỹ thuật.",
+    "questionIds": [
+      44,
+      79,
+      166,
+      227,
+      231,
+      289
+    ]
+  },
+  {
+    "id": 104,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Tính hợp lệ của hồ sơ",
+    "full": "Việc hồ sơ đáp ứng các điều kiện hợp lệ theo quy định",
+    "meaning": "Xét các nội dung như ký, bảo đảm, hiệu lực, tư cách và điều kiện được yêu cầu trong mẫu tương ứng.",
+    "memory": "Không chỉ kiểm tra có nộp đủ số trang hay không.",
+    "questionIds": [
+      48,
+      49
+    ]
+  },
+  {
+    "id": 105,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Bảo đảm cạnh tranh",
+    "full": "Điều kiện về sự độc lập và tránh xung đột lợi ích",
+    "meaning": "Xem quan hệ giữa nhà thầu, chủ đầu tư, tư vấn và các chủ thể liên quan theo đúng trường hợp.",
+    "memory": "Không dùng một tỷ lệ cổ phần cho mọi cặp quan hệ.",
+    "questionIds": [
+      6,
+      28,
+      44,
+      46,
+      47,
+      78
+    ]
+  },
+  {
+    "id": 106,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Độc lập về pháp lý và tài chính",
+    "full": "Mức độ tách biệt được yêu cầu giữa các chủ thể",
+    "meaning": "Được xác định qua các tiêu chí quan hệ, sở hữu, quản lý hoặc tiêu chí luật định của từng trường hợp.",
+    "memory": "Tên công ty khác nhau chưa chắc đã đáp ứng độc lập.",
+    "questionIds": [
+      28,
+      45,
+      46,
+      47,
+      99
+    ]
+  },
+  {
+    "id": 107,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Năng lực và kinh nghiệm",
+    "full": "Khả năng và thành tích để thực hiện công việc",
+    "meaning": "Có thể gồm tài chính, doanh thu, nhân sự, thiết bị, hợp đồng và các tiêu chí tương ứng.",
+    "memory": "Không đồng nhất với tư cách hợp lệ hay kỹ thuật sản phẩm.",
+    "questionIds": [
+      50,
+      52,
+      53,
+      77,
+      80,
+      142
+    ]
+  },
+  {
+    "id": 108,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Hợp đồng tương tự",
+    "full": "Kinh nghiệm hợp đồng đáp ứng yêu cầu tương tự",
+    "meaning": "Xét tính chất, quy mô và phần giá trị được công nhận theo loại gói, mẫu và dữ kiện.",
+    "memory": "Không chỉ nhìn tổng giá trị hợp đồng đã ký.",
+    "questionIds": [
+      52,
+      60,
+      67,
+      70,
+      72,
+      75
+    ]
+  },
+  {
+    "id": 109,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Quy mô hợp đồng tương tự",
+    "full": "Mức giá trị hoặc khối lượng kinh nghiệm cần chứng minh",
+    "meaning": "Được xác định theo cơ sở và tỷ lệ của đúng loại gói, có thể gắn chu kỳ một năm.",
+    "memory": "Không dùng một công thức cho hàng hóa, phi tư vấn và xây lắp.",
+    "questionIds": [
+      67,
+      92,
+      145
+    ]
+  },
+  {
+    "id": 110,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Chu kỳ thực hiện",
+    "full": "Khoảng thời gian lặp lại của công việc",
+    "meaning": "Dùng để quy đổi nhu cầu hoặc kinh nghiệm của gói có công việc lặp lại qua nhiều năm.",
+    "memory": "Tổng giá trị nhiều năm khác giá trị của một chu kỳ năm.",
+    "questionIds": [
+      67,
+      76,
+      114
+    ]
+  },
+  {
+    "id": 111,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Giá trị nghiệm thu",
+    "full": "Phần công việc đã được xác nhận thực hiện",
+    "meaning": "Có thể là cơ sở chứng minh kinh nghiệm theo điều kiện của mẫu và tình huống.",
+    "memory": "Giá trị ký hợp đồng không tự động bằng phần đã nghiệm thu.",
+    "questionIds": [
+      109,
+      114
+    ]
+  },
+  {
+    "id": 112,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Hoàn thành phần lớn",
+    "full": "Trạng thái hoàn thành đạt mức được quy định trong mẫu",
+    "meaning": "Công việc chưa nhất thiết kết thúc toàn bộ nhưng đạt điều kiện được xem xét theo quy định áp dụng.",
+    "memory": "Không tự đặt một tỷ lệ chung cho mọi trường hợp.",
+    "questionIds": [
+      89,
+      360
+    ]
+  },
+  {
+    "id": 113,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Doanh thu bình quân năm",
+    "full": "Doanh thu bình quân của các năm được xét",
+    "meaning": "Chỉ tiêu về quy mô hoạt động, tính theo số liệu và thời kỳ yêu cầu.",
+    "memory": "Khác lợi nhuận, vốn chủ sở hữu và tiền mặt sẵn có.",
+    "questionIds": [
+      51,
+      52,
+      53,
+      145
+    ]
+  },
+  {
+    "id": 114,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Báo cáo tài chính",
+    "full": "Tài liệu phản ánh tình hình tài chính và kết quả hoạt động",
+    "meaning": "Dùng để đánh giá các chỉ tiêu theo kỳ kế toán và khoảng thời gian hồ sơ yêu cầu.",
+    "memory": "Ngày đóng thầu và kỳ tài chính quyết định những năm cần xét.",
+    "questionIds": [
+      108,
+      365
+    ]
+  },
+  {
+    "id": 115,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Đạt / không đạt",
+    "full": "Cách đánh giá theo ngưỡng yêu cầu",
+    "meaning": "Xác định từng nội dung có đáp ứng yêu cầu tối thiểu hay không.",
+    "memory": "Không phải mọi nội dung đều được chấm điểm để bù trừ.",
+    "questionIds": [
+      1,
+      26,
+      27,
+      38,
+      42,
+      44
+    ]
+  },
+  {
+    "id": 116,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Chấm điểm kỹ thuật",
+    "full": "Lượng hóa mức đáp ứng bằng điểm",
+    "meaning": "Đánh giá theo thang điểm, tiêu chí và ngưỡng của hồ sơ.",
+    "memory": "Ngưỡng tổng và ngưỡng tiêu chí thành phần có thể khác nhau.",
+    "questionIds": [
+      55,
+      270,
+      370
+    ]
+  },
+  {
+    "id": 117,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Phương pháp giá thấp nhất",
+    "full": "So sánh giá trên cơ sở đã xử lý theo yêu cầu",
+    "meaning": "Chọn theo mức giá so sánh phù hợp trong số hồ sơ đáp ứng các điều kiện còn lại.",
+    "memory": "Không chỉ nhìn con số giá chào ban đầu.",
+    "questionIds": [
+      84,
+      101,
+      141,
+      232,
+      333,
+      345
+    ]
+  },
+  {
+    "id": 118,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Phương pháp giá đánh giá",
+    "full": "Quy đổi các yếu tố về cùng cơ sở để so sánh",
+    "meaning": "Tính cả các yếu tố ngoài giá theo cách quy đổi trong hồ sơ để xác định giá đánh giá.",
+    "memory": "Giá đánh giá không nhất thiết là số tiền sẽ ghi vào hợp đồng.",
+    "questionIds": [
+      232,
+      273,
+      425
+    ]
+  },
+  {
+    "id": 119,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Kết hợp giữa kỹ thuật và giá",
+    "full": "Đánh giá bằng điểm tổng hợp kỹ thuật và tài chính",
+    "meaning": "Hai thành phần được tính theo trọng số, công thức và điều kiện của hồ sơ.",
+    "memory": "Không mặc định bên có giá thấp nhất sẽ có điểm tổng hợp cao nhất.",
+    "questionIds": [
+      57,
+      103,
+      271,
+      370,
+      425
+    ]
+  },
+  {
+    "id": 120,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Phương pháp giá cố định",
+    "full": "Đánh giá trong giới hạn chi phí đã xác định",
+    "meaning": "Phương pháp dùng cho tư vấn theo quy định, xem xét mức đáp ứng kỹ thuật trong giới hạn chi phí được ấn định.",
+    "memory": "Khác hợp đồng theo đơn giá cố định.",
+    "questionIds": [
+      270
+    ]
+  },
+  {
+    "id": 121,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Phương pháp dựa trên kỹ thuật",
+    "full": "Lựa chọn theo chất lượng kỹ thuật theo quy trình áp dụng",
+    "meaning": "Ưu tiên đánh giá, xếp hạng trên cơ sở kỹ thuật, sau đó thực hiện bước tài chính và thương thảo tương ứng.",
+    "memory": "Không có nghĩa giá và khả năng thanh toán bị bỏ qua hoàn toàn.",
+    "questionIds": [
+      50,
+      103,
+      270
+    ]
+  },
+  {
+    "id": 122,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Quy trình 01 / quy trình 02",
+    "full": "Các trình tự đánh giá E-HSDT theo mẫu áp dụng",
+    "meaning": "Hiểu nhanh: quy trình 01 đánh giá theo các bước của hồ sơ rồi xếp hạng; quy trình 02 xếp theo giá trước, đánh giá tính hợp lệ, năng lực, kinh nghiệm và kỹ thuật của nhà thầu hạng nhất; nếu không đạt mới xét tiếp.",
+    "memory": "Quy trình 02 chỉ dùng khi đáp ứng đồng thời điều kiện về loại gói, phương thức, phương pháp giá thấp nhất và ưu đãi của mẫu; xem câu 232, 334, 345.",
+    "questionIds": [
+      232,
+      333,
+      334,
+      345
+    ]
+  },
+  {
+    "id": 123,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Làm rõ hồ sơ",
+    "full": "Giải thích hoặc bổ sung chứng cứ trong phạm vi được phép",
+    "meaning": "Giúp xác định nội dung hồ sơ mà không được tùy ý thay đổi bản chất chào thầu.",
+    "memory": "Thiếu chứng cứ khác với chưa xác định hàng hóa đã chào.",
+    "questionIds": [
+      362
+    ]
+  },
+  {
+    "id": 124,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Sửa đổi hồ sơ",
+    "full": "Thay đổi nội dung theo cơ chế và thời điểm được phép",
+    "meaning": "Có thể là sửa HSMT của phía mời hoặc sửa HSDT của nhà thầu trước hạn theo quy trình.",
+    "memory": "Sửa đổi khác với làm rõ sau đóng thầu.",
+    "questionIds": [
+      394
+    ]
+  },
+  {
+    "id": 125,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Đối chiếu tài liệu",
+    "full": "Kiểm tra thông tin kê khai với tài liệu chứng minh",
+    "meaning": "Đối chiếu chứng cứ để xác nhận nội dung đã kê khai theo quy trình.",
+    "memory": "Không phải cơ hội tùy ý thay hàng, giá hoặc năng lực đã chào.",
+    "questionIds": [
+      63,
+      64,
+      219
+    ]
+  },
+  {
+    "id": 126,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Thương thảo hợp đồng",
+    "full": "Trao đổi để thống nhất nội dung hợp đồng theo quy trình",
+    "meaning": "Làm rõ, thống nhất các nội dung được phép trước hoàn thiện, ký kết trong trường hợp có bước này.",
+    "memory": "Không phải mọi gói thầu đều thương thảo giống nhau.",
+    "questionIds": [
+      63,
+      103,
+      105,
+      131,
+      132,
+      201
+    ]
+  },
+  {
+    "id": 127,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Hoàn thiện hợp đồng",
+    "full": "Chốt nội dung hợp đồng theo kết quả lựa chọn",
+    "meaning": "Hoàn chỉnh các nội dung để ký phù hợp với hồ sơ, kết quả và thỏa thuận hợp lệ.",
+    "memory": "Biên bản hoàn thiện hợp đồng không phải tài liệu có sẵn trong HSMT ban đầu.",
+    "questionIds": [
+      37,
+      58,
+      131,
+      165,
+      197,
+      201
+    ]
+  },
+  {
+    "id": 128,
+    "category": "Giá và bảo đảm",
+    "term": "Giá gói thầu",
+    "full": "Giá trị của gói được xác định phê duyệt",
+    "meaning": "Căn cứ kinh phí và tổ chức lựa chọn của gói, xác định theo quy định và phạm vi công việc.",
+    "memory": "Không đồng nhất với giá nhà thầu tự chào.",
+    "questionIds": [
+      15,
+      29,
+      34,
+      35,
+      41,
+      43
+    ]
+  },
+  {
+    "id": 129,
+    "category": "Giá và bảo đảm",
+    "term": "Giá dự thầu",
+    "full": "Giá nhà thầu chào trong hồ sơ dự thầu",
+    "meaning": "Được xác định theo cách lập và biểu giá của hồ sơ.",
+    "memory": "Chưa chắc là giá sau sửa lỗi, hiệu chỉnh và giảm giá.",
+    "questionIds": [
+      8,
+      94,
+      100,
+      101,
+      112,
+      117
+    ]
+  },
+  {
+    "id": 130,
+    "category": "Giá và bảo đảm",
+    "term": "Giá đề nghị trúng thầu",
+    "full": "Giá được đề nghị để xét trúng theo hồ sơ và quy định",
+    "meaning": "Trong ngữ cảnh bộ câu hỏi, là giá sau sửa lỗi, hiệu chỉnh sai lệch và trừ giảm giá nếu có.",
+    "memory": "Giá này khác tên gọi giá hợp đồng và giá đánh giá.",
+    "questionIds": [
+      8,
+      84,
+      103,
+      141,
+      186,
+      270
+    ]
+  },
+  {
+    "id": 131,
+    "category": "Giá và bảo đảm",
+    "term": "Giá trúng thầu",
+    "full": "Giá được phê duyệt trong kết quả lựa chọn",
+    "meaning": "Giá của nhà thầu được chọn tại bước phê duyệt kết quả theo quy định.",
+    "memory": "Phân biệt với giá còn đang được đề nghị.",
+    "questionIds": [
+      8,
+      43
+    ]
+  },
+  {
+    "id": 132,
+    "category": "Giá và bảo đảm",
+    "term": "Giá hợp đồng",
+    "full": "Giá trị thỏa thuận trong hợp đồng",
+    "meaning": "Được xác định khi ký và thực hiện theo loại, điều kiện hợp đồng tương ứng.",
+    "memory": "Có thể là cơ sở tính bảo đảm thực hiện hợp đồng; không tự thay bằng giá gói.",
+    "questionIds": [
+      8,
+      43,
+      117,
+      185,
+      202,
+      278
+    ]
+  },
+  {
+    "id": 133,
+    "category": "Giá và bảo đảm",
+    "term": "Tổng mức đầu tư",
+    "full": "Tổng chi phí đầu tư của dự án",
+    "meaning": "Giới hạn hoặc cơ sở quản lý chi phí của cả dự án theo pháp luật áp dụng.",
+    "memory": "Vượt giá gói thầu và vượt tổng mức đầu tư là hai tình huống khác nhau.",
+    "questionIds": [
+      185,
+      278,
+      279,
+      280,
+      282,
+      368
+    ]
+  },
+  {
+    "id": 134,
+    "category": "Giá và bảo đảm",
+    "term": "Sửa lỗi",
+    "full": "Điều chỉnh lỗi theo quy tắc đánh giá",
+    "meaning": "Xử lý lỗi trong hồ sơ, ví dụ lỗi số học, theo nguyên tắc và thứ tự được quy định.",
+    "memory": "Không phải quyền cho nhà thầu tự đổi giá sau đóng thầu.",
+    "questionIds": [
+      8,
+      101,
+      185,
+      200,
+      304,
+      353
+    ]
+  },
+  {
+    "id": 135,
+    "category": "Giá và bảo đảm",
+    "term": "Hiệu chỉnh sai lệch",
+    "full": "Điều chỉnh chênh lệch so với yêu cầu theo quy tắc",
+    "meaning": "Xử lý phần chào thừa, thiếu hoặc khác yêu cầu theo cơ chế được phép.",
+    "memory": "Không đồng nhất với sửa lỗi phép tính.",
+    "questionIds": [
+      8,
+      101,
+      184,
+      185,
+      200,
+      304
+    ]
+  },
+  {
+    "id": 136,
+    "category": "Giá và bảo đảm",
+    "term": "Giảm giá / thư giảm giá",
+    "full": "Đề xuất giảm mức giá của nhà thầu",
+    "meaning": "Được tiếp nhận và xử lý theo điều kiện, cách nộp và thời hạn tương ứng.",
+    "memory": "Thất lạc thư không tự tạo quyền nộp muộn sau đóng thầu.",
+    "questionIds": [
+      8,
+      101,
+      102,
+      103,
+      185,
+      200
+    ]
+  },
+  {
+    "id": 137,
+    "category": "Giá và bảo đảm",
+    "term": "Báo giá",
+    "full": "Thông tin giá do đơn vị cung cấp gửi",
+    "meaning": "Một căn cứ để xác định giá gói thầu khi thực hiện đúng quy trình lấy báo giá.",
+    "memory": "Báo giá khảo sát không phải HSDT trong một cuộc thầu.",
+    "questionIds": [
+      56,
+      237,
+      381,
+      382,
+      383,
+      392
+    ]
+  },
+  {
+    "id": 138,
+    "category": "Giá và bảo đảm",
+    "term": "Giá trung bình của các báo giá",
+    "full": "Mức trung bình của các báo giá được sử dụng",
+    "meaning": "Được tính trên tập báo giá được lựa chọn, xử lý theo quy định áp dụng.",
+    "memory": "Quyền loại trừ báo giá bất thường khác nghĩa vụ bắt buộc loại mọi trường hợp.",
+    "questionIds": [
+      382
+    ]
+  },
+  {
+    "id": 139,
+    "category": "Giá và bảo đảm",
+    "term": "Hạn mức / ngưỡng",
+    "full": "Giới hạn làm căn cứ áp dụng quy định",
+    "meaning": "Có thể là ngưỡng giá, tỷ lệ hoặc giới hạn cho một hình thức, quy trình hay phạm vi cam kết.",
+    "memory": "Phải gắn số với loại gói, nguồn vốn, thời điểm và điều kiện.",
+    "questionIds": [
+      31,
+      32,
+      34,
+      35,
+      73,
+      76
+    ]
+  },
+  {
+    "id": 140,
+    "category": "Giá và bảo đảm",
+    "term": "Bảo đảm dự thầu",
+    "full": "Biện pháp bảo đảm trách nhiệm tham dự thầu",
+    "meaning": "Bảo vệ việc thực hiện các nghĩa vụ dự thầu, hoàn thiện và ký kết trong phạm vi quy định.",
+    "memory": "Khác bảo đảm thực hiện hợp đồng ở giai đoạn sau.",
+    "questionIds": [
+      19,
+      49,
+      53,
+      63,
+      64,
+      98
+    ]
+  },
+  {
+    "id": 141,
+    "category": "Giá và bảo đảm",
+    "term": "Thư bảo lãnh dự thầu",
+    "full": "Cam kết bảo lãnh cho nghĩa vụ dự thầu",
+    "meaning": "Do bên phát hành bảo lãnh thực hiện theo điều kiện, nội dung và hiệu lực được yêu cầu.",
+    "memory": "Có thư nhưng sai giá trị, thời hạn hoặc bên thụ hưởng vẫn có thể không đạt.",
+    "questionIds": [
+      63,
+      64,
+      219,
+      250
+    ]
+  },
+  {
+    "id": 142,
+    "category": "Giá và bảo đảm",
+    "term": "Giấy chứng nhận bảo hiểm bảo lãnh",
+    "full": "Chứng từ bảo lãnh theo cơ chế bảo hiểm được chấp nhận",
+    "meaning": "Một loại chứng từ được xem xét theo điều kiện pháp luật và hồ sơ áp dụng.",
+    "memory": "Không đồng nhất với bảo hiểm hàng hóa hoặc bảo hiểm mọi rủi ro công trình.",
+    "questionIds": [
+      63,
+      64,
+      107,
+      218,
+      219,
+      250
+    ]
+  },
+  {
+    "id": 143,
+    "category": "Giá và bảo đảm",
+    "term": "Hiệu lực hồ sơ dự thầu",
+    "full": "Khoảng thời gian hồ sơ ràng buộc nhà thầu",
+    "meaning": "Nhà thầu chịu trách nhiệm với đề xuất của mình trong thời gian hiệu lực theo quy định.",
+    "memory": "Khác thời hạn bảo lãnh dự thầu và thời gian thực hiện hợp đồng.",
+    "questionIds": [
+      366,
+      408
+    ]
+  },
+  {
+    "id": 144,
+    "category": "Giá và bảo đảm",
+    "term": "Gia hạn hiệu lực",
+    "full": "Kéo dài thời gian còn giá trị của hồ sơ hoặc bảo đảm",
+    "meaning": "Thực hiện theo đề nghị, tình huống và cơ chế được quy định.",
+    "memory": "Không chấp nhận gia hạn không luôn đồng nghĩa rút hồ sơ và bị tịch thu bảo đảm.",
+    "questionIds": [
+      366,
+      408
+    ]
+  },
+  {
+    "id": 145,
+    "category": "Giá và bảo đảm",
+    "term": "Khôi phục hiệu lực",
+    "full": "Làm hồ sơ hoặc bảo đảm đã hết hiệu lực có hiệu lực lại theo cơ chế cho phép",
+    "meaning": "Chỉ áp dụng trong trường hợp và điều kiện quy định.",
+    "memory": "Khác gia hạn khi hiệu lực vẫn đang còn.",
+    "questionIds": [
+      388
+    ]
+  },
+  {
+    "id": 146,
+    "category": "Giá và bảo đảm",
+    "term": "Bảo đảm thực hiện hợp đồng",
+    "full": "Biện pháp bảo đảm nghĩa vụ thực hiện hợp đồng",
+    "meaning": "Được áp dụng sau lựa chọn theo điều kiện và loại hợp đồng.",
+    "memory": "Giá trị và thời hạn phải xét theo hợp đồng, không lấy máy móc từ bảo đảm dự thầu.",
+    "questionIds": [
+      118,
+      119,
+      137,
+      140,
+      185,
+      200
+    ]
+  },
+  {
+    "id": 147,
+    "category": "Giá và bảo đảm",
+    "term": "Bên thụ hưởng",
+    "full": "Bên được nhận quyền lợi theo chứng từ bảo đảm",
+    "meaning": "Tên và thông tin phải đúng theo yêu cầu của hồ sơ, chứng thư và quy định.",
+    "memory": "Sai bên thụ hưởng có thể ảnh hưởng tính hợp lệ.",
+    "questionIds": [
+      268
+    ]
+  },
+  {
+    "id": 148,
+    "category": "Giá và bảo đảm",
+    "term": "Không hoàn trả bảo đảm",
+    "full": "Xử lý bảo đảm khi xảy ra căn cứ quy định",
+    "meaning": "Bên có nghĩa vụ không được nhận lại bảo đảm trong các trường hợp cụ thể.",
+    "memory": "Không phải cứ trả lời sai yêu cầu hoặc không gia hạn là bị xử lý như nhau.",
+    "questionIds": [
+      113
+    ]
+  },
+  {
+    "id": 149,
+    "category": "Giá và bảo đảm",
+    "term": "Ưu đãi trong đấu thầu",
+    "full": "Cơ chế ưu tiên theo đối tượng và điều kiện luật định",
+    "meaning": "Được thực hiện bằng cách tính, điều chỉnh hoặc xếp hạng theo phương pháp áp dụng.",
+    "memory": "Không phải tặng thêm tiền cho nhà thầu hoặc chắc chắn được chọn.",
+    "questionIds": [
+      10,
+      11,
+      69,
+      101
+    ]
+  },
+  {
+    "id": 150,
+    "category": "Giá và bảo đảm",
+    "term": "Chi phí sản xuất trong nước",
+    "full": "Phần chi phí tạo ra hàng hóa tại Việt Nam theo cách xác định áp dụng",
+    "meaning": "Là dữ kiện để xét hàng hóa và mức ưu đãi trong một số câu.",
+    "memory": "Không đồng nhất với quốc tịch của nhà thầu bán hàng.",
+    "questionIds": [
+      101
+    ]
+  },
+  {
+    "id": 151,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng trọn gói",
+    "full": "Hợp đồng có giá trọn gói cho phạm vi xác định",
+    "meaning": "Giá và việc thanh toán được thực hiện cho phạm vi công việc theo điều kiện hợp đồng.",
+    "memory": "Không suy rằng được thay đổi phạm vi tùy ý mà không xem cơ chế sửa đổi.",
+    "questionIds": [
+      283,
+      338
+    ]
+  },
+  {
+    "id": 152,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo đơn giá cố định",
+    "full": "Đơn giá được cố định theo thỏa thuận",
+    "meaning": "Thanh toán trên khối lượng thực tế được xác nhận và đơn giá theo hợp đồng.",
+    "memory": "Cố định đơn giá không có nghĩa khối lượng luôn cố định.",
+    "questionIds": [
+      122,
+      281,
+      283,
+      338
+    ]
+  },
+  {
+    "id": 153,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo đơn giá điều chỉnh",
+    "full": "Đơn giá được điều chỉnh theo cơ chế đã quy định",
+    "meaning": "Việc điều chỉnh áp dụng theo điều kiện, công thức và thời điểm của hợp đồng.",
+    "memory": "Không phải được tăng giá theo ý muốn khi có biến động.",
+    "questionIds": [
+      281
+    ]
+  },
+  {
+    "id": 154,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo thời gian",
+    "full": "Thanh toán theo thời gian và mức thù lao thỏa thuận",
+    "meaning": "Thường xét thời gian chuyên gia thực hiện và các chi phí được quy định.",
+    "memory": "Không chỉ nhìn tổng giá trị mà bỏ định mức thời gian, nhân sự.",
+    "questionIds": [
+      277,
+      283
+    ]
+  },
+  {
+    "id": 155,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo tỷ lệ phần trăm",
+    "full": "Giá hoặc phí được tính theo tỷ lệ trên cơ sở xác định",
+    "meaning": "Áp dụng cho loại công việc và cơ sở tính phù hợp theo quy định.",
+    "memory": "Phải xác định tỷ lệ nhân với đại lượng nào.",
+    "questionIds": [
+      116
+    ]
+  },
+  {
+    "id": 156,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo chi phí cộng phí",
+    "full": "Thanh toán chi phí hợp lệ cộng khoản phí thỏa thuận",
+    "meaning": "Cơ chế thanh toán dựa vào chi phí được chấp nhận và phần phí theo hợp đồng.",
+    "memory": "Khác hợp đồng trọn gói hoặc tính phần trăm trên một cơ sở bất kỳ.",
+    "questionIds": [
+      283
+    ]
+  },
+  {
+    "id": 157,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Thời gian thực hiện gói thầu",
+    "full": "Khoảng thời gian thực hiện công việc của gói theo nội dung được xác định",
+    "meaning": "Dùng trong lập kế hoạch và tổ chức thực hiện theo quy định.",
+    "memory": "Không mặc định trùng toàn bộ thời gian tồn tại của hợp đồng.",
+    "questionIds": [
+      67,
+      76,
+      114,
+      122,
+      194,
+      280
+    ]
+  },
+  {
+    "id": 158,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Thời gian thực hiện hợp đồng",
+    "full": "Thời gian thực hiện nghĩa vụ theo thỏa thuận",
+    "meaning": "Được xác định trong hợp đồng và điều kiện áp dụng.",
+    "memory": "Phân biệt với ngày ký, ngày có hiệu lực và thời gian của dự án.",
+    "questionIds": [
+      41,
+      114,
+      214,
+      279,
+      280,
+      284
+    ]
+  },
+  {
+    "id": 159,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Ngày ký / ngày có hiệu lực",
+    "full": "Mốc ký văn bản và mốc phát sinh hiệu lực",
+    "meaning": "Hai mốc có thể trùng hoặc khác theo điều kiện hợp đồng.",
+    "memory": "Câu hỏi đăng tải hợp đồng có thể lấy ngày có hiệu lực, không lấy ngày ký.",
+    "questionIds": [
+      26,
+      211,
+      276,
+      318,
+      395
+    ]
+  },
+  {
+    "id": 160,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Sửa đổi hợp đồng / phụ lục hợp đồng",
+    "full": "Điều chỉnh hoặc bổ sung nội dung theo cơ chế hợp lệ",
+    "meaning": "Cần xét căn cứ, phạm vi, giá, thời gian và thẩm quyền.",
+    "memory": "Đã có công thức điều chỉnh sẵn có thể khác tình huống cần ký văn bản sửa đổi mới.",
+    "questionIds": [
+      120,
+      122,
+      123,
+      190,
+      275,
+      279
+    ]
+  },
+  {
+    "id": 161,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Tùy chọn mua thêm",
+    "full": "Khả năng mua thêm phạm vi đã được dự kiến theo quy định",
+    "meaning": "Được thực hiện khi đáp ứng điều kiện và phê duyệt tương ứng.",
+    "memory": "Không phải quyền mua thêm vô hạn hoặc tự bỏ lập dự toán phần mua thêm.",
+    "questionIds": [
+      58,
+      358
+    ]
+  },
+  {
+    "id": 162,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Nghiệm thu",
+    "full": "Xác nhận công việc hoặc hàng hóa đáp ứng yêu cầu",
+    "meaning": "Là cơ sở ghi nhận hoàn thành, thanh toán hoặc chứng minh phần kinh nghiệm tùy trường hợp.",
+    "memory": "Khác với chỉ ký hợp đồng hoặc đã xuất hóa đơn.",
+    "questionIds": [
+      9,
+      89,
+      90,
+      110,
+      114,
+      116
+    ]
+  },
+  {
+    "id": 163,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Thanh lý hợp đồng",
+    "full": "Xác nhận việc thực hiện và các nghĩa vụ còn lại khi kết thúc",
+    "meaning": "Tổng kết quyền, nghĩa vụ và việc xử lý theo hợp đồng.",
+    "memory": "Hợp đồng chưa thanh lý vẫn có thể có phần kinh nghiệm được công nhận theo điều kiện.",
+    "questionIds": [
+      43
+    ]
+  },
+  {
+    "id": 164,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Chuyển nhượng thầu",
+    "full": "Chuyển giao công việc trái quy định về thực hiện gói",
+    "meaning": "Hành vi phải phân biệt với việc sử dụng thầu phụ đúng phạm vi được phép.",
+    "memory": "Có thầu phụ không tự động là chuyển nhượng thầu.",
+    "questionIds": [
+      190
+    ]
+  },
+  {
+    "id": 165,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Bất khả kháng",
+    "full": "Sự kiện đáp ứng điều kiện pháp lý về khách quan và khả năng khắc phục",
+    "meaning": "Được xem xét khi xác định trách nhiệm theo quy định và hợp đồng.",
+    "memory": "Không phải mọi khó khăn của nhà thầu đều là bất khả kháng.",
+    "questionIds": [
+      105,
+      118,
+      123,
+      140
+    ]
+  },
+  {
+    "id": 166,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng điện tử",
+    "full": "Hợp đồng được thiết lập bằng thông điệp dữ liệu",
+    "meaning": "Được lập, ký và quản lý theo quy định về giao dịch điện tử và đấu thầu tương ứng.",
+    "memory": "Điện tử là hình thức thể hiện, không xóa nghĩa vụ thực hiện.",
+    "questionIds": [
+      243,
+      255,
+      331,
+      343
+    ]
+  },
+  {
+    "id": 167,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Hệ thống mạng đấu thầu quốc gia",
+    "full": "Hạ tầng điện tử phục vụ hoạt động đấu thầu",
+    "meaning": "Nơi đăng tải thông tin, lập và nộp hồ sơ, mở thầu, chào giá và thực hiện các nghiệp vụ được hỗ trợ.",
+    "memory": "Hệ thống là tên riêng của hạ tầng nghiệp vụ, không phải mọi website mua bán.",
+    "questionIds": [
+      20,
+      22,
+      30,
+      39,
+      40,
+      62
+    ]
+  },
+  {
+    "id": 168,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Đấu thầu qua mạng",
+    "full": "Lựa chọn nhà thầu bằng nghiệp vụ điện tử trên Hệ thống",
+    "meaning": "Các công việc được thực hiện qua Hệ thống theo quy trình áp dụng.",
+    "memory": "Không chỉ là gửi hồ sơ PDF qua email.",
+    "questionIds": [
+      33,
+      62,
+      65,
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "id": 169,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Webform",
+    "full": "Biểu mẫu dữ liệu trực tuyến",
+    "meaning": "Các trường nhập và bảng kê số hóa trên Hệ thống.",
+    "memory": "Quy tắc xử lý khác biệt giữa webform và file đính kèm phụ thuộc loại dữ liệu.",
+    "questionIds": [
+      224,
+      226,
+      246,
+      263
+    ]
+  },
+  {
+    "id": 170,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Tài khoản nghiệp vụ",
+    "full": "Tài khoản thực hiện thao tác theo vai trò trên Hệ thống",
+    "meaning": "Được gắn quyền để người được phân công thực hiện các nghiệp vụ tương ứng.",
+    "memory": "Không nhầm với pháp nhân nhà thầu hoặc tài khoản ngân hàng.",
+    "questionIds": [
+      62,
+      207
+    ]
+  },
+  {
+    "id": 171,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Văn bản điện tử",
+    "full": "Văn bản thể hiện dưới dạng dữ liệu điện tử",
+    "meaning": "Được tạo, gửi, nhận, lưu trữ và xác thực theo yêu cầu áp dụng.",
+    "memory": "Không được kết luận mất giá trị chỉ vì không ở dạng giấy.",
+    "questionIds": [
+      206,
+      247
+    ]
+  },
+  {
+    "id": 172,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Unicode",
+    "full": "Chuẩn mã hóa ký tự",
+    "meaning": "Giúp văn bản tiếng Việt được đọc và hiển thị thống nhất trên hệ thống, phần mềm.",
+    "memory": "Không nhầm bảng mã với tên một phông chữ cụ thể.",
+    "questionIds": [
+      228,
+      264
+    ]
+  },
+  {
+    "id": 173,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Sự cố Hệ thống / tự động gia hạn",
+    "full": "Tình huống Hệ thống không vận hành và cơ chế điều chỉnh mốc tự động",
+    "meaning": "Hệ thống xử lý các mốc bị ảnh hưởng theo quy định của tình huống sự cố.",
+    "memory": "Mốc đánh giá hiệu lực có thể khác cách gia hạn thông thường do chủ đầu tư.",
+    "questionIds": [
+      223,
+      225,
+      266,
+      269,
+      340,
+      341
+    ]
+  },
+  {
+    "id": 174,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Chào giá trực tuyến",
+    "full": "Cơ chế cạnh tranh giá bằng các lượt chào trên Hệ thống",
+    "meaning": "Nhà thầu chào mức giá, được hệ thống ghi nhận và xếp hạng theo quy tắc công bố; có quy trình thông thường và rút gọn.",
+    "memory": "Tên dùng trong tài liệu là chào giá, không phải chào thầu trực tuyến.",
+    "questionIds": [
+      223,
+      234,
+      235,
+      236,
+      237,
+      238
+    ]
+  },
+  {
+    "id": 175,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Chào giá trực tuyến thông thường",
+    "full": "Chào giá sau bước đánh giá lựa chọn nhà thầu đáp ứng điều kiện",
+    "meaning": "Nhà thầu đáp ứng yêu cầu theo quy trình được mời chào giá; kết quả được xử lý theo quy định của gói.",
+    "memory": "Dễ nhớ: đánh giá điều kiện trước, rồi tổ chức phiên chào theo quy trình.",
+    "questionIds": [
+      241,
+      295,
+      301
+    ]
+  },
+  {
+    "id": 176,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Chào giá trực tuyến rút gọn",
+    "full": "Chào giá trực tuyến theo quy trình rút gọn",
+    "meaning": "Áp dụng cho gói đủ điều kiện: công khai yêu cầu mời chào, các nhà thầu tham gia chào giá trên Hệ thống, sau phiên xử lý xếp hạng, đánh giá và trao hợp đồng theo quy trình.",
+    "memory": "Rút gọn không có nghĩa bỏ kiểm tra điều kiện hoặc cứ giá thấp nhất là tự động trúng.",
+    "questionIds": [
+      234,
+      235,
+      236,
+      238,
+      239,
+      240
+    ]
+  },
+  {
+    "id": 177,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Lượt chào giá / giá chào cuối cùng",
+    "full": "Mỗi lần nhà thầu gửi mức giá và mức được ghi nhận lúc kết thúc",
+    "meaning": "Dùng để xác định diễn biến giá và xếp hạng theo quy tắc phiên chào.",
+    "memory": "Nộp hồ sơ sớm nhất khác chào mức thấp nhất sớm nhất.",
+    "questionIds": [
+      239
+    ]
+  },
+  {
+    "id": 178,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Bước giá",
+    "full": "Mức chênh lệch tối thiểu của lần chào sau theo quy tắc phiên",
+    "meaning": "Điều kiện về mức thay đổi giá giữa các lần chào theo quy trình áp dụng.",
+    "memory": "Không đồng nhất bước giá với giới hạn phần trăm của giá chào.",
+    "questionIds": [
+      339
+    ]
+  },
+  {
+    "id": 179,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Trọng số / công thức chào giá",
+    "full": "Các tham số dùng để tính mức giá hoặc xếp hạng",
+    "meaning": "Giúp quy đổi giữa các hạng mục, đơn giá và tổng giá theo mẫu.",
+    "memory": "Phải đọc cách định nghĩa N1, N2 và chức năng cho phép điều chỉnh.",
+    "questionIds": [
+      271,
+      347,
+      348
+    ]
+  },
+  {
+    "id": 180,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Xác nhận chấp thuận được trao hợp đồng",
+    "full": "Bước nhà thầu phản hồi việc nhận thực hiện hợp đồng",
+    "meaning": "Thực hiện trên Hệ thống trong trường hợp và thời hạn được quy định.",
+    "memory": "Từ chối hoặc không xác nhận có hậu quả theo đúng quy trình, không suy từ hình thức khác.",
+    "questionIds": [
+      235,
+      236,
+      238
+    ]
+  },
+  {
+    "id": 181,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Mua sắm trực tuyến",
+    "full": "Cơ chế mua sắm qua Hệ thống theo danh mục và điều kiện áp dụng",
+    "meaning": "Lựa chọn, gửi và xử lý đơn hàng từ các hàng hóa, dịch vụ đủ điều kiện đưa vào cơ chế này.",
+    "memory": "Khác phiên cạnh tranh chào giá nhiều lượt; không phải mọi hành vi mua qua Internet.",
+    "questionIds": [
+      214,
+      242,
+      244,
+      255,
+      261,
+      287
+    ]
+  },
+  {
+    "id": 182,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Đơn hàng",
+    "full": "Yêu cầu mua cụ thể trong cơ chế mua sắm trực tuyến",
+    "meaning": "Thể hiện mặt hàng, số lượng và nội dung mua theo danh mục, điều kiện hệ thống.",
+    "memory": "Cần có bước xác nhận hoặc xử lý theo quy trình, không chỉ bấm chọn sản phẩm.",
+    "questionIds": [
+      299
+    ]
+  },
+  {
+    "id": 183,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Mua sắm tập trung",
+    "full": "Tổ chức mua cho nhu cầu của nhiều đơn vị hoặc nhu cầu tập hợp",
+    "meaning": "Đơn vị mua sắm tập trung tổ chức lựa chọn theo danh mục và cơ chế tương ứng.",
+    "memory": "Bên tổ chức lựa chọn không nhất thiết ký mọi hợp đồng sử dụng cuối cùng.",
+    "questionIds": [
+      75,
+      133,
+      134,
+      135,
+      137,
+      138
+    ]
+  },
+  {
+    "id": 184,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Thỏa thuận khung",
+    "full": "Thỏa thuận xác lập điều kiện chung cho các hợp đồng tiếp theo",
+    "meaning": "Là cơ sở để các đơn vị có nhu cầu ký hợp đồng mua sắm cụ thể trong phạm vi áp dụng.",
+    "memory": "Có khung chưa có nghĩa đã hoàn thành việc mua hàng hoặc được miễn bảo đảm thực hiện.",
+    "questionIds": [
+      136,
+      137,
+      140,
+      143,
+      159,
+      195
+    ]
+  },
+  {
+    "id": 185,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Lựa chọn theo khả năng cung cấp / khối lượng mời thầu",
+    "full": "Hai cách tổ chức lựa chọn trong mua sắm tập trung",
+    "meaning": "Cơ chế xác định khối lượng và danh sách được chọn khác nhau theo khả năng cung cấp hoặc khối lượng mời.",
+    "memory": "Không áp cùng một cách xếp danh sách và phân bổ khối lượng cho cả hai.",
+    "questionIds": [
+      75,
+      141,
+      142,
+      145
+    ]
+  },
+  {
+    "id": 186,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Kiến nghị",
+    "full": "Yêu cầu xem xét lại vấn đề trong quá trình lựa chọn",
+    "meaning": "Gửi theo đối tượng, nơi nhận, thời điểm và quy trình giải quyết được quy định.",
+    "memory": "Khác khiếu nại, khởi kiện hoặc phản ánh nói chung.",
+    "questionIds": [
+      27,
+      148,
+      167,
+      168,
+      169,
+      170
+    ]
+  },
+  {
+    "id": 187,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Hội đồng giải quyết kiến nghị",
+    "full": "Hội đồng được thành lập để xử lý kiến nghị theo quy định",
+    "meaning": "Xem xét và ban hành văn bản giải quyết trong phạm vi trách nhiệm, thời hạn áp dụng.",
+    "memory": "Không phải tổ chuyên gia đánh giá HSDT ban đầu.",
+    "questionIds": [
+      167,
+      168,
+      170,
+      172,
+      173,
+      174
+    ]
+  },
+  {
+    "id": 188,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Bộ phận thường trực",
+    "full": "Đơn vị đầu mối phục vụ Hội đồng giải quyết kiến nghị",
+    "meaning": "Tiếp nhận và thực hiện các công việc hỗ trợ, chuyển giao theo trách nhiệm được giao.",
+    "memory": "Phân biệt vai trò tiếp nhận với thẩm quyền giải quyết cuối cùng.",
+    "questionIds": [
+      170,
+      173,
+      174,
+      179,
+      182
+    ]
+  },
+  {
+    "id": 189,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Chi phí giải quyết kiến nghị",
+    "full": "Khoản chi phí phải nộp trong trường hợp quy định",
+    "meaning": "Tính theo cơ sở, tỷ lệ và mức tối thiểu, tối đa tương ứng.",
+    "memory": "Không tự lấy giá nhà thầu nêu khi hồ sơ tài chính chưa được mở.",
+    "questionIds": [
+      170,
+      171,
+      179,
+      182,
+      183
+    ]
+  },
+  {
+    "id": 190,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Gian lận",
+    "full": "Cố ý cung cấp hoặc làm sai lệch thông tin để đạt lợi ích trong đấu thầu",
+    "meaning": "Ví dụ làm giả tài liệu, hợp đồng tương tự hoặc kê khai sai theo cấu thành hành vi.",
+    "memory": "Khác lỗi nhập liệu vô ý; phải xác định đúng hành vi và chủ thể.",
+    "questionIds": [
+      113,
+      156,
+      158,
+      162,
+      163,
+      221
+    ]
+  },
+  {
+    "id": 191,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Thông thầu",
+    "full": "Dàn xếp hoặc thỏa thuận trái phép làm sai lệch cạnh tranh",
+    "meaning": "Các bên phối hợp theo hành vi bị cấm để ảnh hưởng kết quả lựa chọn.",
+    "memory": "Quan hệ gia đình đơn thuần không tự chứng minh đã có hành vi thông thầu.",
+    "questionIds": [
+      78,
+      164
+    ]
+  },
+  {
+    "id": 192,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Cản trở",
+    "full": "Hành vi ngăn cản trái quy định hoạt động đấu thầu",
+    "meaning": "Làm ảnh hưởng việc thực hiện lựa chọn, kiểm tra hoặc các hoạt động được pháp luật bảo vệ theo cấu thành cụ thể.",
+    "memory": "Không dùng khung cấm của gian lận để áp cho mọi hành vi.",
+    "questionIds": [
+      156,
+      157
+    ]
+  },
+  {
+    "id": 193,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Xung đột lợi ích",
+    "full": "Tình huống vai trò hoặc lợi ích ảnh hưởng tính khách quan",
+    "meaning": "Cần kiểm tra quan hệ, việc phân công và các yêu cầu độc lập.",
+    "memory": "Ví dụ vừa lập vừa thẩm định cùng hồ sơ phải xét quy định về vai trò.",
+    "questionIds": [
+      181
+    ]
+  },
+  {
+    "id": 194,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Cấm tham gia hoạt động đấu thầu",
+    "full": "Chế tài hạn chế tham gia trong thời gian nhất định",
+    "meaning": "Áp dụng với chủ thể, hành vi và phạm vi theo quyết định có căn cứ.",
+    "memory": "Khác bị đánh giá uy tín không tốt hoặc bị mất bảo đảm.",
+    "questionIds": [
+      153,
+      154,
+      155,
+      156,
+      157,
+      158
+    ]
+  },
+  {
+    "id": 195,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Thời hiệu áp dụng / thời gian bị cấm",
+    "full": "Thời hạn được áp dụng chế tài và độ dài của lệnh cấm",
+    "meaning": "Hai đại lượng pháp lý có ý nghĩa và cách tính khác nhau.",
+    "memory": "Câu 153 hỏi thời hiệu; các câu khác hỏi cấm bao lâu.",
+    "questionIds": [
+      79,
+      153,
+      155
+    ]
+  },
+  {
+    "id": 196,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Uy tín nhà thầu",
+    "full": "Thông tin về hành vi và việc thực hiện nghĩa vụ của nhà thầu",
+    "meaning": "Được sử dụng để đánh giá hoặc xử lý theo loại gói, giai đoạn và quy định.",
+    "memory": "Không đồng nhất uy tín với kinh nghiệm, bảo đảm dự thầu hoặc chế tài cấm.",
+    "questionIds": [
+      165,
+      212
+    ]
+  },
+  {
+    "id": 197,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Hủy thầu",
+    "full": "Chấm dứt quá trình lựa chọn trong trường hợp có căn cứ",
+    "meaning": "Được quyết định theo trường hợp và thẩm quyền quy định.",
+    "memory": "Khác tạm dừng hoặc chỉ không công nhận kết quả.",
+    "questionIds": [
+      16,
+      87,
+      148,
+      160,
+      176,
+      187
+    ]
+  },
+  {
+    "id": 198,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Đình chỉ cuộc thầu / không công nhận kết quả",
+    "full": "Biện pháp xử lý quá trình hoặc kết quả lựa chọn",
+    "meaning": "Dừng cuộc thầu hoặc không chấp nhận kết quả khi có căn cứ và quyết định phù hợp.",
+    "memory": "Không phải luôn đồng nghĩa hủy thầu hoặc cấm nhà thầu.",
+    "questionIds": [
+      148,
+      159,
+      160,
+      176,
+      195,
+      198
+    ]
+  },
+  {
+    "id": 199,
+    "category": "Kiến nghị và vi phạm",
+    "term": "Lưu trữ hồ sơ / hồ sơ hoàn công / quyết toán",
+    "full": "Giữ tài liệu; ghi nhận công trình thực tế; xác định chi phí hoàn thành",
+    "meaning": "Các nhóm tài liệu khác nhau phục vụ quản lý, kiểm tra và thanh quyết toán.",
+    "memory": "Không gán cùng một thời hạn lưu cho mọi loại hồ sơ.",
+    "questionIds": [
+      16,
+      18,
+      26,
+      206,
+      247
+    ]
+  },
+  {
+    "id": 200,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Đấu thầu trong nước",
+    "full": "Cuộc lựa chọn có phạm vi tham gia trong nước theo quy định",
+    "meaning": "Xác định đối tượng được dự theo hồ sơ và căn cứ áp dụng.",
+    "memory": "Hàng hóa nhập khẩu không tự làm cuộc thầu trở thành quốc tế.",
+    "questionIds": [
+      13,
+      29,
+      130,
+      315,
+      414,
+      415
+    ]
+  },
+  {
+    "id": 201,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Đấu thầu quốc tế",
+    "full": "Cuộc lựa chọn có phạm vi tham gia của chủ thể trong và ngoài nước",
+    "meaning": "Nhà thầu trong nước và nước ngoài có thể tham dự theo điều kiện áp dụng.",
+    "memory": "Không phải cuộc thầu chỉ dành cho nhà thầu nước ngoài.",
+    "questionIds": [
+      7,
+      11,
+      13,
+      14,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 202,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Đấu thầu nội khối",
+    "full": "Lựa chọn trong phạm vi các bên thuộc cam kết hiệp định",
+    "meaning": "Xác định nhà thầu và hàng hóa, dịch vụ theo cơ chế nội khối của văn bản áp dụng.",
+    "memory": "Nội khối khác trong nước.",
+    "questionIds": [
+      315,
+      316,
+      323
+    ]
+  },
+  {
+    "id": 203,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Mua sắm chính phủ",
+    "full": "Mua sắm của các cơ quan chủ thể được xác định theo cam kết",
+    "meaning": "Trong hiệp định, phải xét danh sách cơ quan, đối tượng mua, ngưỡng và ngoại lệ.",
+    "memory": "Không phải mọi giao dịch có tiền nhà nước đều tự thuộc mọi cam kết FTA.",
+    "questionIds": [
+      310,
+      312,
+      314,
+      321,
+      325
+    ]
+  },
+  {
+    "id": 204,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Nước thành viên / bên tham gia",
+    "full": "Quốc gia hoặc bên có tư cách trong hiệp định được xét",
+    "meaning": "Tư cách phải xác định theo định nghĩa, phạm vi và thời điểm của đúng hiệp định.",
+    "memory": "Không dùng danh sách ký ban đầu thay cho số thành viên ở mọi thời điểm.",
+    "questionIds": [
+      311,
+      315,
+      322,
+      323,
+      378
+    ]
+  },
+  {
+    "id": 205,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Thời kỳ chuyển tiếp / bảo lưu / ngoại lệ",
+    "full": "Các điều kiện giới hạn hoặc lộ trình thực hiện cam kết",
+    "meaning": "Có thể cho phép áp dụng cơ chế riêng trong phạm vi, thời gian được thỏa thuận.",
+    "memory": "Đừng học một tỷ lệ ưu đãi cố định cho toàn bộ lộ trình.",
+    "questionIds": [
+      23,
+      29,
+      54,
+      64,
+      99,
+      119
+    ]
+  },
+  {
+    "id": 206,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Ngưỡng mở cửa thị trường",
+    "full": "Mức giá trị và điều kiện để một gói thuộc phạm vi cam kết",
+    "meaning": "Phải xét đồng thời chủ thể mua, hàng hóa dịch vụ và các điều kiện khác.",
+    "memory": "Giá lớn không tự động có nghĩa thuộc hiệp định.",
+    "questionIds": [
+      314,
+      379,
+      380
+    ]
+  },
+  {
+    "id": 207,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Dự án đầu tư có sử dụng đất",
+    "full": "Dự án gắn với việc sử dụng đất theo pháp luật áp dụng",
+    "meaning": "Một nhóm dự án được xét điều kiện tổ chức lựa chọn nhà đầu tư trong bộ câu hỏi.",
+    "memory": "Không phải mọi dự án có diện tích đất đều đương nhiên phải đấu thầu.",
+    "questionIds": [
+      411,
+      413
+    ]
+  },
+  {
+    "id": 208,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Phương án đầu tư kinh doanh",
+    "full": "Đề xuất cách tổ chức thực hiện và vận hành dự án",
+    "meaning": "Thể hiện giải pháp, nguồn lực, tổ chức và hiệu quả dự kiến theo yêu cầu.",
+    "memory": "Khác chỉ tiêu duy nhất về tiền nộp ngân sách.",
+    "questionIds": [
+      426,
+      427,
+      428,
+      430
+    ]
+  },
+  {
+    "id": 209,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Lợi ích xã hội lợi ích nhà nước",
+    "full": "Phương pháp đánh giá trong lựa chọn nhà đầu tư",
+    "meaning": "Đánh giá theo các tiêu chí, công thức của hồ sơ để xem hiệu quả dự án mang lại.",
+    "memory": "Không lấy giá thấp nhất của nhà thầu mua hàng để thay phương pháp này.",
+    "questionIds": [
+      425,
+      427,
+      428
+    ]
+  },
+  {
+    "id": 210,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Hiệu quả sử dụng đất",
+    "full": "Trục tiêu chuẩn đánh giá tài chính của dự án tương ứng",
+    "meaning": "Dùng để đánh giá dự án như khu đô thị, khu dân cư theo quy định và dữ kiện câu hỏi.",
+    "memory": "Không dùng một tiêu chí đất đai cho mọi dự án theo luật ngành.",
+    "questionIds": [
+      426,
+      427,
+      428
+    ]
+  },
+  {
+    "id": 211,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Hiệu quả đầu tư phát triển ngành lĩnh vực địa phương",
+    "full": "Trục đánh giá hiệu quả của dự án theo lĩnh vực quản lý",
+    "meaning": "Được dùng theo loại dự án và yêu cầu pháp luật ngành, lĩnh vực.",
+    "memory": "Phân biệt với hiệu quả sử dụng đất và phương pháp đánh giá tổng thể.",
+    "questionIds": [
+      426,
+      427,
+      428
+    ]
+  },
+  {
+    "id": 212,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Điểm tổng hợp / xếp hạng",
+    "full": "Kết quả kết hợp các tiêu chí theo công thức đánh giá",
+    "meaning": "Dùng để xác định thứ hạng sau khi đáp ứng các điều kiện của hồ sơ.",
+    "memory": "Đứng đầu một tiêu chí riêng chưa chắc đứng đầu kết quả tổng hợp.",
+    "questionIds": [
+      86,
+      141,
+      201,
+      270,
+      292,
+      300
+    ]
+  },
+  {
+    "id": 213,
+    "category": "Hiệp định và nhà đầu tư",
+    "term": "Chấp thuận chủ trương đầu tư",
+    "full": "Quyết định cho phép về các nội dung chủ trương của dự án",
+    "meaning": "Là mốc và căn cứ trong thủ tục đầu tư theo pháp luật áp dụng.",
+    "memory": "Không đồng nghĩa đã lựa chọn xong nhà đầu tư hoặc được miễn đấu thầu.",
+    "questionIds": [
+      417,
+      429
+    ]
+  },
+  {
+    "id": 214,
+    "category": "Hình thức và quy trình",
+    "term": "Đàm phán giá",
+    "full": "Hình thức lựa chọn thông qua đàm phán theo trường hợp được quy định",
+    "meaning": "Đàm phán với nhà thầu theo cơ chế, đối tượng và thẩm quyền áp dụng.",
+    "memory": "Khác thương thảo hợp đồng là một bước trong một số quy trình lựa chọn.",
+    "questionIds": [
+      134,
+      251,
+      329,
+      331,
+      393,
+      404
+    ]
+  },
+  {
+    "id": 215,
+    "category": "Hình thức và quy trình",
+    "term": "Có sự tham gia thực hiện của cộng đồng",
+    "full": "Hình thức giao cộng đồng tham gia thực hiện công việc đủ điều kiện",
+    "meaning": "Tổ chức lựa chọn, thực hiện theo cơ chế riêng cho loại gói và đối tượng được phép.",
+    "memory": "Không phải mọi việc cộng đồng tham gia đều được bỏ yêu cầu của quy trình.",
+    "questionIds": [
+      331
+    ]
+  },
+  {
+    "id": 216,
+    "category": "Hình thức và quy trình",
+    "term": "Lựa chọn tư vấn cá nhân",
+    "full": "Lựa chọn cá nhân cung cấp dịch vụ tư vấn",
+    "meaning": "Đánh giá năng lực chuyên môn, kinh nghiệm và điều kiện theo quy trình tương ứng.",
+    "memory": "Không đồng nhất cá nhân tư vấn với doanh nghiệp tư vấn có nhiều nhân sự.",
+    "questionIds": [
+      331
+    ]
+  },
+  {
+    "id": 217,
+    "category": "Hình thức và quy trình",
+    "term": "Gói thầu chia phần",
+    "full": "Một gói được chia thành các phần để dự thầu và xét kết quả",
+    "meaning": "Nhà thầu tham gia một hoặc nhiều phần theo yêu cầu; việc xét từng phần và tổng gói tuân theo hồ sơ.",
+    "memory": "Không chỉ chọn từng giá thấp nhất rồi bỏ qua điều kiện tổng thể.",
+    "questionIds": [
+      186,
+      187
+    ]
+  },
+  {
+    "id": 218,
+    "category": "Nền tảng và chủ thể",
+    "term": "Phân cấp / ủy quyền",
+    "full": "Giao thực hiện thẩm quyền hoặc công việc theo cơ chế tương ứng",
+    "meaning": "Cần đọc đúng người được giao, phạm vi nội dung và trách nhiệm của mỗi cơ chế.",
+    "memory": "Không tự hiểu giao một việc là chuyển mọi quyền phê duyệt.",
+    "questionIds": [
+      24,
+      62,
+      149,
+      293
+    ]
+  },
+  {
+    "id": 219,
+    "category": "Nền tảng và chủ thể",
+    "term": "Thẩm định / phê duyệt",
+    "full": "Kiểm tra xem xét và quyết định chấp thuận",
+    "meaning": "Thẩm định phục vụ việc xem xét; phê duyệt là quyết định của chủ thể có thẩm quyền.",
+    "memory": "Người thẩm định không đương nhiên là người phê duyệt.",
+    "questionIds": [
+      8,
+      22,
+      30,
+      31,
+      33,
+      37
+    ]
+  },
+  {
+    "id": 220,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Hồ sơ đề xuất kỹ thuật / tài chính",
+    "full": "Hai phần nội dung của hồ sơ dự thầu theo phương thức áp dụng",
+    "meaning": "Phần kỹ thuật trình bày giải pháp và khả năng đáp ứng; phần tài chính trình bày giá và nội dung tài chính theo mẫu.",
+    "memory": "Đạt kỹ thuật mới được mở tài chính trong phương thức và điều kiện tương ứng.",
+    "questionIds": [
+      12,
+      17,
+      19,
+      21,
+      23,
+      26
+    ]
+  },
+  {
+    "id": 221,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Chứng chỉ nghiệp vụ chuyên môn về đấu thầu",
+    "full": "Chứng chỉ chứng minh đáp ứng yêu cầu nghiệp vụ theo quy định",
+    "meaning": "Là một điều kiện đối với các vị trí, trường hợp phải có chứng chỉ.",
+    "memory": "Chuyên gia chuyên ngành và thành viên tổ chuyên gia thông thường có thể có điều kiện khác nhau.",
+    "questionIds": [
+      384,
+      385
+    ]
+  },
+  {
+    "id": 222,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Nghĩa vụ nộp thuế",
+    "full": "Trách nhiệm kê khai và thực hiện nghĩa vụ thuế theo yêu cầu",
+    "meaning": "Được chứng minh bằng dữ liệu trích xuất hoặc tài liệu hợp lệ trong hồ sơ theo quy định.",
+    "memory": "Không nhầm tài liệu khai thuế với tài liệu chứng minh đã thực hiện nghĩa vụ.",
+    "questionIds": [
+      357
+    ]
+  },
+  {
+    "id": 223,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Xét duyệt trúng thầu",
+    "full": "Kiểm tra các điều kiện để đề nghị hoặc phê duyệt nhà thầu được chọn",
+    "meaning": "Thực hiện trên cơ sở hồ sơ đáp ứng và kết quả đánh giá, xếp hạng theo yêu cầu.",
+    "memory": "Đứng hạng nhất chưa đủ nếu không đáp ứng các điều kiện xét trúng.",
+    "questionIds": [
+      84,
+      101,
+      270,
+      274,
+      286,
+      359
+    ]
+  },
+  {
+    "id": 224,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Tiêu chuẩn định mức",
+    "full": "Chuẩn hoặc giới hạn do cơ quan có thẩm quyền ban hành",
+    "meaning": "Có thể áp dụng cho việc mua sắm, sử dụng và giá trị của các tài sản, hàng hóa tương ứng.",
+    "memory": "Tổng giá gói thấp chưa chắc khắc phục việc vượt định mức của từng mặt hàng.",
+    "questionIds": [
+      84
+    ]
+  },
+  {
+    "id": 225,
+    "category": "Giá và bảo đảm",
+    "term": "Hiệu lực bảo đảm dự thầu",
+    "full": "Khoảng thời gian cam kết bảo đảm còn có giá trị",
+    "meaning": "Được xác định theo yêu cầu và cơ chế của đúng trường hợp bảo đảm.",
+    "memory": "Không tự coi bằng hiệu lực HSDT hoặc thời gian thực hiện gói.",
+    "questionIds": [
+      269
+    ]
+  },
+  {
+    "id": 226,
+    "category": "Giá và bảo đảm",
+    "term": "Thuế giá trị gia tăng",
+    "full": "Thuế tính trên giá trị tăng thêm theo pháp luật thuế",
+    "meaning": "Một cấu phần có thể phải tính khi xác định giá, chi phí hoặc biểu chào trong đề.",
+    "memory": "Đọc rõ con số đã bao gồm thuế hay chưa; không cộng lại hai lần.",
+    "questionIds": [
+      22
+    ]
+  },
+  {
+    "id": 227,
+    "category": "Giá và bảo đảm",
+    "term": "Chi phí đăng tải / tiền bán hồ sơ",
+    "full": "Khoản phí công khai thông tin và khoản thu từ cung cấp hồ sơ",
+    "meaning": "Hai khoản có đối tượng, cách thu và cách sử dụng khác nhau theo quy định.",
+    "memory": "Không đồng nhất với chi phí giải quyết kiến nghị.",
+    "questionIds": [
+      22
+    ]
+  },
+  {
+    "id": 228,
+    "category": "Giá và bảo đảm",
+    "term": "Giá trị thanh lý",
+    "full": "Giá trị được xác nhận khi thanh lý hợp đồng",
+    "meaning": "Được dùng trong tình huống xác định phần công việc đã thực hiện khi lập kế hoạch.",
+    "memory": "Khác giá gói ban đầu và giá trị hợp đồng dự kiến.",
+    "questionIds": [
+      43
+    ]
+  },
+  {
+    "id": 229,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Bảo hành",
+    "full": "Nghĩa vụ sửa chữa hoặc khắc phục khiếm khuyết theo thỏa thuận và quy định",
+    "meaning": "Nhà cung cấp hoặc nhà thầu bảo đảm chất lượng trong phạm vi, thời hạn bảo hành.",
+    "memory": "Khác bảo lãnh và bảo hiểm bảo lãnh.",
+    "questionIds": [
+      71,
+      93,
+      136,
+      276,
+      344,
+      354
+    ]
+  },
+  {
+    "id": 230,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Bảo hiểm công trình",
+    "full": "Cơ chế bảo hiểm rủi ro của công trình theo điều kiện bảo hiểm",
+    "meaning": "Là đối tượng dịch vụ trong ví dụ về hợp đồng tính theo tỷ lệ phần trăm.",
+    "memory": "Không nhầm với chứng nhận bảo hiểm bảo lãnh dự thầu.",
+    "questionIds": [
+      116
+    ]
+  },
+  {
+    "id": 231,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Bản vẽ hoàn công",
+    "full": "Tài liệu ghi nhận công trình thực tế đã thi công",
+    "meaning": "Phản ánh các nội dung thực hiện để phục vụ quản lý và lưu trữ theo quy định.",
+    "memory": "Khác bản vẽ thiết kế dùng trước thi công.",
+    "questionIds": [
+      18
+    ]
+  },
+  {
+    "id": 232,
+    "category": "Hình thức và quy trình",
+    "term": "Ngày làm việc / ngày",
+    "full": "Hai cách xác định đơn vị thời gian",
+    "meaning": "Ngày làm việc tính theo chế độ làm việc áp dụng, thông thường không tính ngày lễ và ngày nghỉ hằng tuần của chế độ đó. Thời hạn ghi bằng ngày cần đọc theo đúng quy tắc tính thời hạn của điều khoản.",
+    "memory": "Không tự đổi 5 ngày thành 5 ngày làm việc hoặc ngược lại.",
+    "questionIds": [
+      16,
+      19,
+      26,
+      37,
+      40,
+      64
+    ]
+  },
+  {
+    "id": 233,
+    "category": "Hình thức và quy trình",
+    "term": "Thời hạn tối thiểu / tối đa",
+    "full": "Giới hạn dưới và trên của thời gian hoặc đại lượng",
+    "meaning": "Tối thiểu là không được ít hơn; tối đa là không được nhiều hơn mức được quy định.",
+    "memory": "Đọc cả sự kiện bắt đầu tính và các điều kiện đi kèm.",
+    "questionIds": [
+      29,
+      112,
+      128,
+      129,
+      130,
+      155
+    ]
+  },
+  {
+    "id": 234,
+    "category": "Hình thức và quy trình",
+    "term": "Giải phóng mặt bằng",
+    "full": "Tổ chức bồi thường hỗ trợ và xử lý mặt bằng phục vụ dự án",
+    "meaning": "Phần công việc tự thực hiện và phần phải thuê tư vấn cần phân biệt khi lập kế hoạch.",
+    "memory": "Không gom toàn bộ nội dung giải phóng mặt bằng thành một cách xử lý duy nhất.",
+    "questionIds": [
+      42
+    ]
+  },
+  {
+    "id": 235,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Công khai minh bạch trách nhiệm giải trình",
+    "full": "Nguyên tắc công bố rõ ràng và chịu trách nhiệm về quyết định",
+    "meaning": "Các bên thực hiện nghĩa vụ thông tin, làm rõ căn cứ và chịu trách nhiệm theo vai trò.",
+    "memory": "Được tự quyết mua sắm không có nghĩa được bỏ các nguyên tắc này.",
+    "questionIds": [
+      6,
+      12,
+      24
+    ]
+  },
+  {
+    "id": 236,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "I II III IV",
+    "full": "Số La Mã 1 2 3 4",
+    "meaning": "Dùng đánh số chương, mục hoặc cấp công trình theo ngữ cảnh.",
+    "memory": "Chương III là chương 3; cấp II là cấp 2, không phải tên hồ sơ.",
+    "questionIds": [
+      109,
+      360
+    ]
+  },
+  {
+    "id": 237,
+    "category": "Viết tắt công nghệ ký hiệu",
+    "term": "VTV / MISA",
+    "full": "Tên đơn vị hoặc sản phẩm được dùng trong ví dụ",
+    "meaning": "VTV là Đài Truyền hình Việt Nam; MISA được dùng như tên phần mềm kế toán trong tình huống.",
+    "memory": "Đây là tên riêng, không phải tên hình thức đấu thầu hay phương pháp đánh giá.",
+    "questionIds": [
+      4
+    ]
+  },
+  {
+    "id": 238,
+    "category": "Hợp đồng và thực hiện",
+    "term": "Hợp đồng theo kết quả đầu ra",
+    "full": "Hợp đồng gắn thanh toán với kết quả đầu ra được yêu cầu",
+    "meaning": "Việc thanh toán dựa trên kết quả được xác nhận và điều kiện đã thỏa thuận.",
+    "memory": "Khác trả theo chi phí thực tế cộng phí hoặc theo thời gian chuyên gia.",
+    "questionIds": [
+      283
+    ]
+  },
+  {
+    "id": 239,
+    "category": "Đấu thầu điện tử và mua sắm",
+    "term": "Chữ ký số",
+    "full": "Một dạng chữ ký điện tử dùng cơ chế mật mã và chứng thư tương ứng",
+    "meaning": "Dùng để xác thực chủ thể ký và hỗ trợ kiểm tra tính toàn vẹn của dữ liệu điện tử.",
+    "memory": "Không phải ảnh chụp chữ ký tay dán vào file.",
+    "questionIds": [
+      267
+    ]
+  },
+  {
+    "id": 240,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Thông số kỹ thuật",
+    "full": "Các đặc tính đo lường hoặc mô tả yêu cầu của hàng hóa công việc",
+    "meaning": "Ví dụ công suất, kích thước, tính năng hoặc tiêu chuẩn phải đáp ứng theo hồ sơ.",
+    "memory": "Không nhầm thông số bắt buộc với câu quảng cáo chung trong catalog.",
+    "questionIds": [
+      344
+    ]
+  },
+  {
+    "id": 241,
+    "category": "Loại gói và kỹ thuật",
+    "term": "Phạm vi cung cấp",
+    "full": "Các hàng hóa dịch vụ và công việc phải thực hiện",
+    "meaning": "Xác định cung cấp những gì, số lượng, khối lượng và các nghĩa vụ liên quan theo yêu cầu.",
+    "memory": "Không chỉ có hàng chính; có thể kèm lắp đặt, đào tạo và bảo hành.",
+    "questionIds": [
+      58
+    ]
+  },
+  {
+    "id": 242,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Bản gốc / bản chụp",
+    "full": "Bản phát hành gốc và bản sao thể hiện nội dung tài liệu",
+    "meaning": "Ý nghĩa và cách sử dụng phụ thuộc loại hồ sơ, quy trình giấy hoặc điện tử.",
+    "memory": "Không bê nguyên quy tắc đối chiếu bản giấy sang hồ sơ qua mạng.",
+    "questionIds": [
+      49,
+      53,
+      219,
+      250,
+      292,
+      346
+    ]
+  },
+  {
+    "id": 243,
+    "category": "Hồ sơ và đánh giá",
+    "term": "Tài liệu chứng minh",
+    "full": "Chứng cứ xác nhận thông tin đã kê khai",
+    "meaning": "Ví dụ hợp đồng, biên bản nghiệm thu, báo cáo tài chính hoặc giấy tờ được yêu cầu.",
+    "memory": "Bổ sung chứng cứ không đồng nghĩa được thay đổi nội dung dự thầu.",
+    "questionIds": [
+      60,
+      102,
+      226,
+      246,
+      302
+    ]
+  },
+  {
+    "id": 244,
+    "category": "Hình thức và quy trình",
+    "term": "Dự thầu độc lập",
+    "full": "Một nhà thầu tự đứng tên tham dự",
+    "meaning": "Nhà thầu tham gia với tư cách riêng, khác hình thức liên danh nhiều thành viên.",
+    "memory": "Dự thầu độc lập vẫn có thể sử dụng thầu phụ đúng quy định.",
+    "questionIds": [
+      109,
+      360
+    ]
+  }
+]
